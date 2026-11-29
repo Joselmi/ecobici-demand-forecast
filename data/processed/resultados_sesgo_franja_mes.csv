@@ -1,0 +1,85 @@
+franja,modelo,mes,sesgo_rel_%
+Pico de la mañana (8 a 9 h),Promedio histórico,2026-03,-5.16
+Pico de la mañana (8 a 9 h),Promedio histórico,2026-04,-2.06
+Pico de la mañana (8 a 9 h),Promedio histórico,2026-05,-6.489
+Pico de la mañana (8 a 9 h),Promedio histórico,2026-06,4.556
+Pico de la mañana (8 a 9 h),Promedio histórico,2026-07,1.635
+Pico de la mañana (8 a 9 h),Promedio histórico,2026-08,-2.227
+Pico de la mañana (8 a 9 h),Promedio histórico,2026-09,-2.46
+Mediodía (11 a 13 h),Promedio histórico,2026-03,-1.33
+Mediodía (11 a 13 h),Promedio histórico,2026-04,-1.727
+Mediodía (11 a 13 h),Promedio histórico,2026-05,-1.339
+Mediodía (11 a 13 h),Promedio histórico,2026-06,-1.787
+Mediodía (11 a 13 h),Promedio histórico,2026-07,6.665
+Mediodía (11 a 13 h),Promedio histórico,2026-08,4.389
+Mediodía (11 a 13 h),Promedio histórico,2026-09,1.489
+Pico de la tarde (17 a 18 h),Promedio histórico,2026-03,-2.908
+Pico de la tarde (17 a 18 h),Promedio histórico,2026-04,0.284
+Pico de la tarde (17 a 18 h),Promedio histórico,2026-05,3.661
+Pico de la tarde (17 a 18 h),Promedio histórico,2026-06,16.406
+Pico de la tarde (17 a 18 h),Promedio histórico,2026-07,19.389
+Pico de la tarde (17 a 18 h),Promedio histórico,2026-08,11.388
+Pico de la tarde (17 a 18 h),Promedio histórico,2026-09,9.228
+Noche (20 a 22 h),Promedio histórico,2026-03,-5.626
+Noche (20 a 22 h),Promedio histórico,2026-04,-0.634
+Noche (20 a 22 h),Promedio histórico,2026-05,1.582
+Noche (20 a 22 h),Promedio histórico,2026-06,19.56
+Noche (20 a 22 h),Promedio histórico,2026-07,14.194
+Noche (20 a 22 h),Promedio histórico,2026-08,22.95
+Noche (20 a 22 h),Promedio histórico,2026-09,13.363
+Pico de la mañana (8 a 9 h),Media 4 semanas,2026-03,0.512
+Pico de la mañana (8 a 9 h),Media 4 semanas,2026-04,-2.482
+Pico de la mañana (8 a 9 h),Media 4 semanas,2026-05,-1.541
+Pico de la mañana (8 a 9 h),Media 4 semanas,2026-06,10.348
+Pico de la mañana (8 a 9 h),Media 4 semanas,2026-07,-3.259
+Pico de la mañana (8 a 9 h),Media 4 semanas,2026-08,-1.994
+Pico de la mañana (8 a 9 h),Media 4 semanas,2026-09,-0.006
+Mediodía (11 a 13 h),Media 4 semanas,2026-03,0.246
+Mediodía (11 a 13 h),Media 4 semanas,2026-04,-2.181
+Mediodía (11 a 13 h),Media 4 semanas,2026-05,0.139
+Mediodía (11 a 13 h),Media 4 semanas,2026-06,1.537
+Mediodía (11 a 13 h),Media 4 semanas,2026-07,4.561
+Mediodía (11 a 13 h),Media 4 semanas,2026-08,-1.141
+Mediodía (11 a 13 h),Media 4 semanas,2026-09,-1.22
+Pico de la tarde (17 a 18 h),Media 4 semanas,2026-03,3.418
+Pico de la tarde (17 a 18 h),Media 4 semanas,2026-04,-1.605
+Pico de la tarde (17 a 18 h),Media 4 semanas,2026-05,3.272
+Pico de la tarde (17 a 18 h),Media 4 semanas,2026-06,12.599
+Pico de la tarde (17 a 18 h),Media 4 semanas,2026-07,-3.215
+Pico de la tarde (17 a 18 h),Media 4 semanas,2026-08,-1.705
+Pico de la tarde (17 a 18 h),Media 4 semanas,2026-09,-1.16
+Noche (20 a 22 h),Media 4 semanas,2026-03,3.138
+Noche (20 a 22 h),Media 4 semanas,2026-04,0.72
+Noche (20 a 22 h),Media 4 semanas,2026-05,2.353
+Noche (20 a 22 h),Media 4 semanas,2026-06,16.152
+Noche (20 a 22 h),Media 4 semanas,2026-07,-4.809
+Noche (20 a 22 h),Media 4 semanas,2026-08,1.308
+Noche (20 a 22 h),Media 4 semanas,2026-09,-5.217
+Pico de la mañana (8 a 9 h),XGBoost,2026-03,-3.193
+Pico de la mañana (8 a 9 h),XGBoost,2026-04,-3.537
+Pico de la mañana (8 a 9 h),XGBoost,2026-05,-4.707
+Pico de la mañana (8 a 9 h),XGBoost,2026-06,6.509
+Pico de la mañana (8 a 9 h),XGBoost,2026-07,-3.27
+Pico de la mañana (8 a 9 h),XGBoost,2026-08,-4.436
+Pico de la mañana (8 a 9 h),XGBoost,2026-09,-2.938
+Mediodía (11 a 13 h),XGBoost,2026-03,-0.219
+Mediodía (11 a 13 h),XGBoost,2026-04,-1.987
+Mediodía (11 a 13 h),XGBoost,2026-05,-0.217
+Mediodía (11 a 13 h),XGBoost,2026-06,-0.23
+Mediodía (11 a 13 h),XGBoost,2026-07,4.039
+Mediodía (11 a 13 h),XGBoost,2026-08,0.697
+Mediodía (11 a 13 h),XGBoost,2026-09,-0.256
+Pico de la tarde (17 a 18 h),XGBoost,2026-03,-0.773
+Pico de la tarde (17 a 18 h),XGBoost,2026-04,-1.445
+Pico de la tarde (17 a 18 h),XGBoost,2026-05,2.867
+Pico de la tarde (17 a 18 h),XGBoost,2026-06,13.994
+Pico de la tarde (17 a 18 h),XGBoost,2026-07,8.526
+Pico de la tarde (17 a 18 h),XGBoost,2026-08,4.492
+Pico de la tarde (17 a 18 h),XGBoost,2026-09,4.132
+Noche (20 a 22 h),XGBoost,2026-03,-3.115
+Noche (20 a 22 h),XGBoost,2026-04,-0.726
+Noche (20 a 22 h),XGBoost,2026-05,3.288
+Noche (20 a 22 h),XGBoost,2026-06,19.249
+Noche (20 a 22 h),XGBoost,2026-07,6.892
+Noche (20 a 22 h),XGBoost,2026-08,15.048
+Noche (20 a 22 h),XGBoost,2026-09,7.531

@@ -1,0 +1,13 @@
+definición,grupo,modelo,estaciones,filas,demanda_media,RMSE,MAE,Sesgo,Sesgo_%_de_demanda,% del error cuadrático total
+por volumen,críticas,Promedio histórico,68,57120,6.9503,5.0707,2.7928,0.3744,5.3867,39.5435
+por volumen,resto,Promedio histórico,608,509952,2.4714,2.0984,1.2972,0.1484,6.0046,60.4565
+por volumen,críticas,Media 4 semanas,68,57120,6.9503,4.6311,2.7105,-0.0511,-0.7351,34.7377
+por volumen,resto,Media 4 semanas,608,509952,2.4714,2.1244,1.3081,-0.0256,-1.0367,65.2623
+por volumen,críticas,XGBoost (global),68,57120,6.9503,4.471,2.5943,0.171,2.461,35.8587
+por volumen,resto,XGBoost (global),608,509952,2.4714,2.0013,1.247,0.0473,1.9126,64.1413
+por déficit,críticas,Promedio histórico,68,57120,4.9544,4.5895,2.3098,0.2546,5.1394,32.3942
+por déficit,resto,Promedio histórico,608,509952,2.695,2.219,1.3513,0.1618,6.0043,67.6058
+por déficit,críticas,Media 4 semanas,68,57120,4.9544,4.1221,2.2093,-0.0449,-0.9061,27.5209
+por déficit,resto,Media 4 semanas,608,509952,2.695,2.2388,1.3643,-0.0263,-0.9765,72.4791
+por déficit,críticas,XGBoost (global),68,57120,4.9544,4.0038,2.126,0.0672,1.3559,28.7568
+por déficit,resto,XGBoost (global),608,509952,2.695,2.1092,1.2995,0.0589,2.1856,71.2432

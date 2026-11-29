@@ -1,0 +1,679 @@
+estacion,volumen_train,deficit_diario_train,critica_volumen,critica_deficit,nombre
+271-272,47401,109.255,True,True,CE-271-272 Jesús García - Carlos J. Meneses
+548,42518,38.925,True,True,CE-548 Dr. Mariano Azuela - Jose Antonio Alzate
+27,39817,30.953,True,True,CE-027 Reforma- Havre
+208,38915,43.009,True,True,CE-208 Hesiodo-Lamartine
+64,36870,0.802,True,False,CE-064 Sonora - Ámsterdam
+555,33435,9.717,True,False,CE-555 Ribera de San Cosme - Insurgentes Centro
+38,32839,28.047,True,True,CE-038 Cozumel - Puebla
+237-238,31421,16.594,True,True,CE-237-238 Andrés Bello-George Eliot
+1,30309,12.34,True,False,CE-001 Río Sena-Río Balsas
+194,30221,11.349,True,False,CE-194 Circuito Mahatma Gandhi-Reforma
+52,29672,2.17,True,False,CE-052 Hidalgo - Trujano
+14,29605,29.085,True,True,CE-014 Reforma - Río de Plata
+18,29550,29.764,True,True,CE-018 Reforma - Río Rhin
+43,28381,4.453,True,False,CE-043 Revillagigedo - Juárez
+31,28077,10.434,True,False,CE-031 Hamburgo - Insurgentes
+29,27670,-4.557,True,False,CE-029 Reforma - Bucareli
+28,27523,6.0,True,False,CE-028 Toledo- Tokio
+158-159,27488,27.0,True,True,CE-158-159 Huatabampo-Eje 1 Pte. Av. Cuauhtémoc
+154,27429,4.311,True,False,CE-154 Tuxpan-Tlaxcala
+494,27300,23.962,True,True,CE-494 Tláloc - Calzada México Tacuba
+134,27037,-2.915,True,False,CE-134 Álvaro Obregón-Orizaba
+182,26227,4.604,True,False,CE-182 Progreso-Astrónomos
+32,24163,8.981,True,False,CE-032 Londres - Sevilla
+56,24111,15.972,True,True,CE-056 Alvaro Obregón - Medellin
+242,23781,4.632,True,False,CE-242 Pról. Moliere-Miguel de Cervantes Saavedra
+495,23423,31.538,True,True,CE-495 Amado Nervo - de los Maestros
+47,23415,13.34,True,False,CE-047 Plaza Madrid-Medellín
+36,23369,12.434,True,False,CE-036 Puebla - Veracruz
+7,23306,13.198,True,False,CE-007 Río Elba - Río Lerma
+10,23146,15.009,True,True,CE-010 Reforma - Ramírez
+174,23053,18.104,True,True,CE-174 Joaquín Garcia Icazbalceta-Ignacio Manuel Altamirano
+17,22924,25.151,True,True,CE-017 Reforma - Río Tiber
+86,22468,-0.009,True,False,CE-086 Sullivan-Insurgentes
+273-274,22138,117.368,True,True,CE-273-274 Luis Donaldo Colosio - Av. Jesús García
+563,22081,11.453,True,False,CE-563 Doctor Velasco - Niños Héroes
+74,22053,6.217,True,False,CE-074 Nuevo León - Ozulama
+19,21962,36.887,True,True,CE-019 Reforma - Río Rhin
+107-108,21947,20.066,True,True,CE-107-108 Tolsa-Balderas
+594,21786,4.811,True,False,CE-594 Xochicalco - Obrero Mundial
+41,21601,4.481,True,False,CE-041 Reforma - Av. de la República
+141,21536,-0.472,True,False,CE-141 Zacatecas-Luis Cabrera
+53,21523,1.019,True,False,CE-053 Fernando Montes de Oca - Tula
+257,21354,6.792,True,False,CE-257 Manuel Maria Contreras-Villalongin
+390-391,21183,13.443,True,True,CE-390-391 Oso-Félix Cuevas
+270,21152,7.123,True,False,CE-270 De la República-Ponciano Arriaga
+139,20905,0.009,True,False,CE-139 Tonalá-Guanajuato
+116,20879,4.594,True,False,CE-116 Londres-Roma
+192-193,20843,16.764,True,True,CE-192-193 Rubén Darío.Reforma
+142,20629,-1.745,True,False,CE-142 San Luis Potosí-Eje 2 Pte. Monterrey
+45,20622,10.679,True,False,CE-045 Durango - Sonora
+111,20408,10.189,True,False,CE-111 Guillermo Prieto - Joaquín Velázquez de León
+266-267,20335,53.226,True,True,CE-266-267 Jesús García - Carlos J. Meneses
+68,20275,0.509,True,False,CE-068 Tamaulipas - Michoacán
+553,20195,17.066,True,True,CE-553  Jaime Torres Bodet - Ribera de San Cosme
+389,19989,10.019,True,False,CE-389 Santander-Félix Cuevas
+30,19828,11.774,True,False,CE-030 Hamburgo - Amberes
+59,19670,4.396,True,False,CE-059 Popocatépetl - Ámsterdam
+449,19634,13.349,True,False,CE-449 Acapulco-Puebla
+15,19457,15.075,True,True,CE-015 Reforma - Río Mississippi
+16,19428,25.557,True,True,CE-016 Reforma - Río Tiber
+146,19180,4.708,True,False,CE-146 Coahuila-Manzanillo
+61,19172,0.189,True,False,CE-061 Avenida México - Sonora
+72,19167,3.094,True,False,CE-072 Mazatlán - Alfonso Reyes
+145,19149,4.255,True,False,CE-145 Yucatán-Chiapas
+465,19041,33.34,True,True,CE-465 Lago Ginebra-Lago Wetter
+560,18984,11.094,True,False,CE-560 Doctor Liceaga - Eje Central
+5,18916,20.755,True,True,CE-005 Río Pánuco Río Tiber
+260,18915,5.368,True,False,CE-260 Av. Juárez-Balderas
+115,18787,14.5,False,True,CE-115 Roma-Dinamarca
+121,18715,2.708,False,False,CE-121 Niza-Chapultepec
+217,18645,9.642,False,False,CE-217 Euler-Horacio
+54,18496,7.349,False,False,CE-054 Parque España - Sonora
+492,18491,23.5,False,True,CE-492 Lago Cuitzeo - Felipe Carrillo Puerto
+20,18350,7.208,False,False,CE-020 Reforma- Río Támesis
+476,18322,2.481,False,False,CE-476 Lago Como-Laguna de Mayrán
+6,18243,13.481,False,True,CE-006 Río Pánuco - Río Sena
+37,18201,17.632,False,True,CE-037 Guadalajara - Puebla
+150,18118,5.217,False,False,CE-150 Campeche-Medellín
+195,18059,7.406,False,False,CE-195 Reforma-Circuito Mahatma Gandhi
+136,17904,1.387,False,False,CE-136 Álvaro Obregón-Tonalá
+197,17647,10.896,False,False,CE-197 Presa Falcón - Miguel De Cervantes Saavedra
+119,17614,3.66,False,False,CE-119 Turín-Abraham González
+123,17514,12.717,False,False,CE-123 Claudio Bernard-Dr. Lavista
+621,17463,9.443,False,False,CE-621 Lago Poniente - Calzada de Tlalpan
+644,17439,5.915,False,False,CE-644 Monrovia - Popocatépetl (Eje 8 Sur)
+66,17401,2.981,False,False,CE-066 Mazatlán - Francisco Márquez
+149,17396,5.84,False,False,CE-149 Mérida-Antonio M. Anza
+70,17062,-0.566,False,False,CE-070 Parque México - Michoacán
+96,16985,7.481,False,False,CE-096 López-Ayuntamiento
+117,16904,17.594,False,True,CE-117 Londres-Nápoles
+183,16634,15.019,False,True,CE-183 Gabino Barreda-Guillermo Prieto
+33,16532,2.481,False,False,CE-033 Londres - Florencia
+685,16456,0.557,False,False,CE-685 Av De la Paz - Insurgentes
+34,16434,2.198,False,False,CE-034 Liverpool - Génova
+211,16415,21.481,False,True,CE-211 Isaac Newton-Horacio
+302,16395,11.566,False,False,CE-302 Luz Saviñón-Magdalena
+212,16364,19.651,False,True,CE-212 Hegel-Horacio
+474,16258,22.179,False,True,CE-474 Bahía de San Hipólito-Bahía del Espíritu Santo
+46,16248,13.877,False,True,CE-046 Durango - Salamanca
+4,16165,4.17,False,False,CE-004 Río Nilo - Río Panuco
+126,16050,-1.84,False,False,CE-126 Jalapa-Puebla
+164,15946,3.509,False,False,CE-164 Bajío-Tlacotalpan
+40,15944,3.283,False,False,CE-040 Oaxaca - Puebla
+151,15936,3.858,False,False,CE-151 Campeche-Tonalá
+185,15735,2.915,False,False,CE-185 General Antonio Léon-General Pedro Antonio de los Santos
+35,15729,3.113,False,False,CE-035 Liverpool - Génova
+584,15702,12.868,False,False,CE-584 Enrique Granados - José Peón Contreras (Eje 3)
+87,15682,2.358,False,False,CE-087 Gante - Venustiano Carranza
+291,15677,4.651,False,False,CE-291 Magdalena-División Del Norte
+618,15619,1.774,False,False,CE-618 Bartolomé R. Salido - Edzna
+635,15588,8.651,False,False,CE-635 Calzada Santa Cruz - Antillas
+133,15581,5.962,False,False,CE-133 Colima-Morelia
+131,15434,0.349,False,False,CE-131 Colima-Jalapa
+77,15360,7.717,False,False,CE-077 Choapan - Tamaulipas
+710,15246,17.679,False,True,CE-710 Molino del Rey - Glorieta de la Lealtad
+317,15243,3.274,False,False,CE-317 Avenida Coyoacán-Torres Adalid
+73,15220,0.123,False,False,CE-073 Campeche - Tamaulipas
+190,15201,6.358,False,False,CE-190 Gobernador Ignacio Esteva-Maestro José Vasconcelos
+25,15193,4.519,False,False,CE-025 Reforma - Estocolmo
+256,15175,3.274,False,False,CE-256 Gómez Farías-Sadi Carnot
+3,15113,6.208,False,False,CE-003 Reforma - Insurgentes
+628,15016,2.066,False,False,CE-628 Tenayuca - Chichen Itzá
+405,14995,8.132,False,False,CE-405 División Del Norte-Municipio Libre
+85,14964,2.943,False,False,CE-085 Rosas Moreno - Sullivan
+593,14964,7.472,False,False,CE-593 Zempoala - Diagonal de San Antonio
+137,14892,1.472,False,False,CE-137 Álvaro Obregón-Mérida
+175,14809,2.217,False,False,CE-175 Mutualismo-José Martí
+128,14802,3.415,False,False,CE-128 Orizaba-Río de Janeiro
+169,14737,9.943,False,False,CE-169 Prosperidad-Progreso
+24,14709,13.066,False,False,CE-024 Reforma- Florencia
+180,14706,2.575,False,False,CE-180 Quintana Roo-Villahermosa
+608,14699,7.632,False,False,CE-608 Ahorro Postal - Francisco Márquez
+675,14690,3.764,False,False,CE-675 Manuel Castro Padilla - Av. Revolución
+480,14651,2.943,False,False,CE-480 Lago Iseo-Av. Marina Nacional
+595,14644,2.934,False,False,CE-595 Yacatas - Diagonal de San Antonio
+596,14636,2.274,False,False,CE-596 Cumbres de Maltrata - Uxmal
+223,14539,13.16,False,False,CE-223 Isaac Newton-Presidente Masaryk
+135,14440,7.991,False,False,CE-135 Álvaro Obregón-Morelia
+398,14348,7.292,False,False,CE-398 Juan Sánchez Azcona-Félix Cuevas
+71,14315,2.651,False,False,CE-071 Amsterdam - Michoacan
+155,14264,4.896,False,False,CE-155 Jalapa-Tlaxcala
+372,14249,0.745,False,False,CE-372 Dr. Roberto Gayol-Tlacoquemécatl
+369,14209,1.84,False,False,CE-369 Porfirio Díaz-Av. Insurgentes
+82,14138,0.792,False,False,CE-082 Independencia - Marroquí
+163,14121,13.132,False,False,CE-163 Toluca-Bajío
+255,14065,13.962,False,True,CE-255 José Rosas Moreno-Guillermo Prieto
+84,14059,7.132,False,False,CE-084 Chilpancingo - Tlaxcala
+51,13966,12.594,False,False,CE-051 Colima - Oaxaca
+80,13956,5.113,False,False,CE-080 Nuevo León - Aguascalientes
+49,13924,6.519,False,False,CE-049 Mazatlán - Juan de la Barrera
+668,13897,3.462,False,False,CE-668 Plateros - Capuchinas
+253,13858,10.434,False,False,CE-253 Dante-Tolstoi
+152,13839,1.849,False,False,CE-152 Tlacotalpan-Campeche
+464,13819,2.123,False,False,CE-464 Mateo Alemán-Prolongación Moliere
+477,13788,9.802,False,False,CE-477 Lago Iseo-Laguna de Mayrán
+11,13753,4.425,False,False,CE-011 Río Amazonas - Río Lerma
+340,13658,7.83,False,False,CE-340 Anaxágoras-Avenida Eugenia
+79,13657,1.953,False,False,CE-079 Saltillo - Alfonso Reyes
+166,13650,6.283,False,False,CE-166 Progreso-Cda. Antonio Maceo
+165,13646,3.491,False,False,CE-165 Bajío-Eje 2 Pte. Monterrey
+129,13614,0.896,False,False,CE-129 Tonalá-Durango
+60,13581,3.236,False,False,CE-060 Mazatlán - Fernando Montes de Oca
+125,13511,5.028,False,False,CE-125 Morelia-Circular de Morelia
+377,13488,4.009,False,False,CE-377 Heriberto Frías-Miguel Laurent
+170,13430,9.075,False,False,CE-170 Observatorio Oriente-Revolución
+499,13428,7.557,False,False,CE-499 de los Maestros - Calzada de los Gallos
+23,13405,8.208,False,False,CE-023 Reforma - Praga
+310,13378,4.16,False,False,CE-310 Calle 1-Av. Patriotismo
+69,13344,0.236,False,False,CE-069 Michoacán - Ámsterdam
+463,13341,2.613,False,False,CE-463 Lago Andrómaco-Lago Zurich
+638,13240,5.113,False,False,CE-638 Av Pirineos - C. Antillas
+112,13197,2.962,False,False,CE-112 Av. Morelos-Abraham González
+498,13159,10.726,False,False,CE-498 de los Maestros - Plan de Agua Prieta
+120,13156,2.009,False,False,CE-120 Marsella-Nápoles
+26,13123,7.66,False,False,CE-026 Reforma - Versalles
+711,13111,27.415,False,True,CE-711 Molino del Rey - Av. Constituyentes
+206,13100,5.047,False,False,CE-206 Homero-Moliere
+549,13038,16.189,False,True,CE-549 Sor Juana Ines de la Cruz - Dr. Atl
+118,13023,6.991,False,False,CE-118 Liverpool-Dinamarca
+76,13016,2.406,False,False,CE-076 Chilpancingo - Campeche
+173,13002,15.67,False,True,CE-173 Minería-José Martí
+39,12976,9.764,False,False,CE-039 Puebla - Medellín
+485,12955,1.802,False,False,CE-485 Lago de Pátzcuaro - Marina Nacional
+12,12898,2.066,False,False,CE-012 Río Lerma - Villalongín
+186,12855,4.472,False,False,CE-186 Gob. Gregorio V. Gelati-Gral. Francisco Molinos del Campo
+481,12842,5.132,False,False,CE-481 Lago Garda - Mariano Escobedo
+447,12840,9.745,False,False,CE-447 Agustín Melgar-Zamora
+546,12731,15.075,False,True,CE-546 Salvador Díaz Mirón - Santa María la Ribera
+2,12653,10.057,False,False,CE-002 Río Guadalquivir - Río Nazas
+130,12639,0.028,False,False,CE-130 Mérida-Durango
+172,12612,9.764,False,False,CE-172 General Francisco Murguía-José Martí
+67,12591,0.906,False,False,CE-067 Vicente Suárez - Michoacán
+75,12558,1.368,False,False,CE-075 Alfonso Reyes - Atlixco
+475,12553,10.708,False,False,CE-475 Lago Muritz-Lago Alberto
+450,12515,11.783,False,False,CE-450 Ramos Arizpe- Av México Tenochtitlan
+374,12459,3.877,False,False,CE-374 Pitágoras-Pilares
+235-236,12458,5.792,False,False,CE-235-236 Campos Elíseos-Moliere
+588,12418,6.311,False,False,CE-588  Av. Fernando - La coruña
+502,12346,8.123,False,False,CE-502 Mar Mediterráneo - Callejón de la Zanja
+466,12334,12.642,False,False,CE-466 Lago Onega-Lago Ladoga
+42,12268,10.585,False,False,CE-042 Sinaloa - Valladolid
+544,12188,9.868,False,False,CE-544 Salvador Díaz Mirón - Nogal
+489,12137,7.368,False,False,CE-489 Lago Chalco - Laguna Tamiahua
+63,12126,2.981,False,False,CE-063 Nuevo León - Laredo
+305,12097,4.34,False,False,CE-305 Avenida del Parque-Arizona
+48,12092,-0.387,False,False,CE-048 Independencia - Azueta
+140,12086,0.736,False,False,CE-140 Mérida-Zacatecas
+281,12068,6.66,False,False,CE-281 Pitágoras-La Morena
+114,12051,3.679,False,False,CE-114 Lucerna-Abraham González
+160,12005,14.972,False,True,CE-160 Alfonso Herrera-Gabino Barreda
+384,11961,8.991,False,False,CE-384 Empresa-Poussin
+551,11945,8.264,False,False,CE-551 Nogal - Ribera de San Cosme
+461,11942,6.66,False,False,CE-461 Presa Don Martín-Boulevard Miguel De Cervantes Saavedra
+254,11932,11.877,False,False,CE-254 Alfonso Herrera-Miguel Shultz
+132,11914,1.009,False,False,CE-132 Colima-Frontera
+81,11895,10.698,False,False,CE-081 Aguascalientes - Insurgentes
+399,11890,7.019,False,False,CE-399 Heriberto Frías-San Lorenzo
+576,11848,8.5,False,False,CE-576 Doctor Arce - Jose Maria Vertiz
+143,11828,1.934,False,False,CE-143 Córdoba-San Luis Potosí
+222,11790,8.915,False,False,CE-222 Alejandro Dumas-Presidente Masarik
+106,11762,7.67,False,False,CE-106 San Jerónimo-José María Pino Suarez
+280,11699,5.5,False,False,CE-280 Anaxágoras-Obrero Mundial
+113,11694,3.179,False,False,CE-113 General Prim-Versalles
+162,11672,5.613,False,False,CE-162 Tehuantepec-Medellín
+9,11650,7.066,False,False,CE-009 Río Guadalquivir - Río Lerma
+545,11584,11.0,False,False,CE-545 Sabino - Salvador Díaz Mirón
+455,11582,15.5,False,True,CE-455 Pedregal-Ferrocarril De Cuernavaca
+124,11575,5.708,False,False,CE-124 Claudio Bernard-Dr. Liceaga
+566,11571,13.5,False,True,CE-566 Dr. Jiménez - Dr. García Diego
+286,11557,2.104,False,False,CE-286 13 de Septiembre-Avenida Patriotismo
+575,11477,8.991,False,False,CE-575 Fernando Ramírez - Eje Central
+179,11425,1.66,False,False,CE-179 Nuevo León-Quintana Roo
+507,11275,11.179,False,False,CE-507 Mar Mediterráneo - Azcapotzalco
+538,11272,5.736,False,False,CE-538 Nogal - Eligio Ancona
+329,11253,9.302,False,False,CE-329 Calle 13-Avenida 1
+565,11245,5.547,False,False,CE-565 Dr. Martinez del Rio - Dr. Lucio
+543,11221,13.604,False,True,CE-543 Jaime Torres Bodet - Manuel Carpio
+167,11147,6.491,False,False,CE-167 General Salvador Alvarado-Progreso
+250,11132,20.302,False,True,CE-250 Darwin-Mariano Escobedo
+295,11111,6.075,False,False,CE-295 Anaxágoras-Eje 4 Sur Xola
+21,11056,21.802,False,True,CE-021 Reforma - Dublín
+147,11050,3.179,False,False,CE-147 Coahuila-Orizaba
+292,11024,3.934,False,False,CE-292 Adolfo Prieto-Eje 4 Sur Xola
+425,11014,-0.283,False,False,CE-425 Nicolas San Juan-Avenida Universidad
+688,10978,0.764,False,False,CE-688 Panzacola - Miguel Ángel de Quevedo
+144,10978,6.189,False,False,CE-144 Frontera-San Luis Potosí
+467,10939,3.943,False,False,CE-467 Lago Mayor-Lago Alberto
+204,10933,25.443,False,True,CE-204 Temístocles-Homero
+541,10914,12.736,False,False,CE-541 Eligio Ancona - Naranjo
+299,10903,3.509,False,False,CE-299 Romero de Terreros-Mier Y Pesado
+359,10896,3.896,False,False,CE-359 Matías Romero -Pestalozzi
+486,10840,1.651,False,False,CE-486 Izcoatl - Circuito Interior Melchor Ocampo
+188,10836,2.764,False,False,CE-188 Gobernador Melchor Múzquiz-Gobernador Ignacio Esteva
+58,10830,3.67,False,False,CE-058 Parque España - Juan de la Barrera
+323,10820,2.387,False,False,CE-323 Concepción Beistegui-Gabriel Mancera
+290,10802,3.283,False,False,CE-290 Yosemite-Colorado
+243,10781,0.623,False,False,CE-243 Lago Filt-Miguel de Cervantes Saavedra
+397,10757,4.255,False,False,CE-397 San Lorenzo-Gabriel Mancera
+138,10757,5.689,False,False,CE-138 Guanajuato-Frontera
+385,10655,17.481,False,True,CE-385 Poussin-Empresa
+99,10642,4.755,False,False,CE-099 Ernesto Pugibet-Luis Moya
+259,10642,6.264,False,False,CE-259 Tómas Alva Edison-Ponciano Arriaga
+571,10539,7.83,False,False,CE-571 Manuel M. Flores - Calzada San Antonio Abad
+13,10518,17.915,False,True,CE-013 Reforma - Río Mississippi
+50,10473,6.575,False,False,CE-050 Cuernavaca - Veracruz
+365,10422,7.33,False,False,CE-365 Holbein-Avenida Revolución
+550,10414,12.632,False,False,CE-550 Sor Juana Ines de la Cruz - Fresno
+210,10410,23.151,False,True,CE-210 Eugenio Sue-Horacio
+44,10386,8.962,False,False,CE-044 Durango - Veracruz
+268-269,10338,45.745,False,True,CE-268-269 Luis Donaldo Colosio - Av. Jesús García
+219,10336,5.755,False,False,CE-219 Esopo-FC de Cuernavaca
+648,10308,8.717,False,False,CE-648 Rafael Olivia - 20 de agosto
+78,10285,11.33,False,False,CE-078 Benjamín Hill - Tamaulipas
+597,10267,5.66,False,False,CE-597 Diagonal San Antonio - Icacos
+224,10224,7.736,False,False,CE-224 Hegel-Presidente Masaryk
+539,10196,8.142,False,False,CE-539 Naranjo - Av. Ricardo Flores Magon
+8,10139,5.623,False,False,CE-008 Reforma - General Prim
+83,10130,2.311,False,False,CE-083 Alfonso Reyes - Nuevo León
+98,10092,3.943,False,False,CE-098 Emilio Dondé-Av. Balderas
+127,10060,1.453,False,False,CE-127 Puebla-Merida
+181,10027,1.321,False,False,CE-181 Benjamín Franklin - Ometusco
+582,10013,4.425,False,False,CE-582 Antonio Solis-San Antonio Abad
+552,9987,11.915,False,False,CE-552 Fresno - Ribera de San Cosme
+225,9982,7.642,False,False,CE-225 Petrarca-Presidente Masaryk
+599,9956,6.887,False,False,CE-599 La Morena - Zempoala
+513,9954,1.821,False,False,CE-513 Av. Aquiles Serdán - Av. Invierno
+233,9945,3.311,False,False,CE-233 Julio Verne-Luis G. Urbina
+547,9917,24.972,False,True,CE-547 Dr. Enrique González Martínez - Salvador Díaz Mirón
+326,9853,3.057,False,False,CE-326 Eugenia-Nebraska
+460,9841,4.17,False,False,CE-460 Juan Vázquez De Mella-Homero
+92,9759,4.009,False,False,CE-092 San Ildefonso-República de Argentina
+401,9729,2.349,False,False,CE-401 San Lorenzo-Avenida Cuauhtémoc
+578,9714,10.368,False,False,CE-578 Doctor Jiménez - Doctor Federico Gómez Santos
+226,9675,9.491,False,False,CE-226 Wallon-Presidente Masaryk
+65,9667,4.604,False,False,CE-065 Marconi - Tacuba
+228,9658,3.943,False,False,CE-228 Campos Elíseos-La Fontaine
+554,9626,15.991,False,True,CE-554 Heroes Ferrocarrileros - Mariano Azuela
+351,9622,6.519,False,False,CE-351 Calle 27-Avenida Revolución
+277,9600,4.623,False,False,CE-277 Prolongación Tonalá-Obrero Mundial
+303,9588,15.104,False,True,CE-303 Montecito-Av. Insurgentes
+232,9568,7.406,False,False,CE-232 Taine - Rubén Darío
+156,9560,4.311,False,False,CE-156 Tepic-Ario
+22,9555,23.443,False,True,CE-022 Reforma - Manchester
+386,9537,14.415,False,True,CE-386 Poussin-Donatello
+625,9518,3.802,False,False,CE-625 Zempoala - Angel Urraza
+404,9515,8.434,False,False,CE-404 Miguel Laurent-Avenida División Del Norte
+205,9497,7.66,False,False,CE-205 Taine-Homero
+441,9497,-0.443,False,False,CE-441 Puente Xoco-Real de Mayorazgo
+207,9495,9.132,False,False,CE-207 Torquato Tasso-Homero
+252,9492,11.396,False,False,CE-252 Víctor Hugo-Shakespeare
+171,9487,8.142,False,False,CE-171 Comercio-Jose Martí
+591,9471,10.594,False,False,CE-591 Simón Bolívar - La Coruña
+168,9459,4.962,False,False,CE-168 Comercio-Progreso
+562,9380,9.821,False,False,CE-562 Claudio Bernard - José María Vertiz
+624,9370,10.066,False,False,CE-624 Luis Spota - Eje Central Lázaro Cárdenas
+412,9367,2.33,False,False,CE-412 Parroquia-Avenida Universidad
+564,9332,8.981,False,False,CE-564 Doctor Carmona y Valle - Doctor Velasco
+459,9288,8.745,False,False,CE-459 Volcán-Montes Urales
+490,9276,7.698,False,False,CE-490 Lago Garda - FFCC
+209,9249,2.764,False,False,CE-209 Solón-Horacio
+62,9239,3.538,False,False,CE-062 Fernando Montes de Oca - Amatlan
+327,9221,2.594,False,False,CE-327 Georgia -Pensilvania
+282,9221,2.594,False,False,CE-282 La Morena-Eje 2 Poniente Gabriel Mancera
+613,9175,2.557,False,False,CE-613 Luz Saviñón - Doctor José María Vertiz
+568,9164,8.906,False,False,CE-568 Doctor Barragán - Doctor Erazo
+328,9135,6.575,False,False,CE-328 Avenida 1-Calle 7
+178,9131,8.877,False,False,CE-178 Tamaulipas-Francisco Murguía
+288,9121,2.962,False,False,CE-288 11 de Abril-Avenida 2
+542,9080,8.575,False,False,CE-542 Dr. Enrique González Martínez - Eligio Ancona
+95,9044,3.123,False,False,CE-095 20 de Noviembre-Venustiano Carranza
+393,9039,1.896,False,False,CE-393 Adolfo Prieto-Félix Cuevas
+239,8991,9.274,False,False,CE-239 Rincón del Bosque-Ruben Darío
+484,8990,3.113,False,False,CE-484 Laguna Mayran - Lago Cuitzeo
+258,8940,1.094,False,False,CE-258 Circuito Interior-Juan Escutia
+630,8936,6.179,False,False,CE-630 Cuicuilco - Motozintla
+337,8933,3.0,False,False,CE-337 San Borja-Martín Mendalde
+370,8865,4.066,False,False,CE-370 Tlacoquemécatl-Av. Insurgentes
+300,8855,4.104,False,False,CE-300 Providencia -Luz Saviñón
+419,8825,2.236,False,False,CE-419 Actipan-Cadiz
+623,8823,10.113,False,False,CE-623 Fernando Montes de Oca - Antonio Rodríguez
+248,8809,15.17,False,True,CE-248 Shakespeare-Lafayette
+315,8765,2.783,False,False,CE-315 Alabama-Montana
+448,8761,8.708,False,False,CE-448 Dr. Andrade-Arcos De Belén
+103,8755,14.887,False,True,CE-103 Joaquín Velázquez de León - García Icazbalceta
+261,8755,24.849,False,True,CE-261 Paseo de la Reforma-Río de la Plata
+187,8713,2.66,False,False,CE-187 General Cano-Gobernador Gregorio V. Gelati
+234,8672,6.396,False,False,CE-234 Tres Picos-Arquímides
+284,8663,2.575,False,False,CE-284 Dakota-Vermont
+55,8651,1.528,False,False,CE-055  5 De Mayo - Bolívar
+523,8644,8.991,False,False,CE-523 Toronjil - Av. Cuitlahuac
+520,8598,17.802,False,True,CE-520 Salónica - Eje 3 Norte Camarones
+191,8594,6.226,False,False,CE-191 Gobernador Rafael Rebollar-Gobernador Vicente Eguía
+334,8555,1.5,False,False,CE-334 Nueva York-Av. Insurgentes
+110,8539,8.274,False,False,CE-110 Dr. Valenzuela-Dr. Río de la loza
+440,8534,3.142,False,False,CE-440  Martin Mendalde - M. López Cotilla
+231,8492,9.321,False,False,CE-231 Isaac Newton-Aristóteles
+184,8490,5.434,False,False,CE-184 General Gómez Pedraza-Gobernador Tiburcio Montiel
+321,8445,6.16,False,False,CE-321 Torres Adalid-Anaxágoras
+157,8434,6.84,False,False,CE-157 Tepic-Tlacotalpan
+600,8430,3.755,False,False,CE-600 Cumbres de Acultzingo - Av. Universidad
+276,8423,4.481,False,False,CE-276 Anaxágoras-Obrero Mundial
+633,8358,9.057,False,False,CE-633 Canarias - Calzada Santa Cruz
+57,8313,2.491,False,False,CE-057 Cuernavaca - Juan Escutia
+316,8287,6.83,False,False,CE-316 San Francisco-Concepción Beistegui
+338,8286,2.038,False,False,CE-338 Nicolás San Juan-San Borja
+218,8206,6.283,False,False,CE-218 Hegel-Ibarbourou
+427,8188,4.245,False,False,CE-427 Avenida México-Coyoacán-Av. Popocatépetl (Eje 8)
+378,8175,-0.123,False,False,CE-378 Miguel Laurent-Amores
+672,8137,8.764,False,False,CE-672 José María Velasco - Damas
+392,8071,0.028,False,False,CE-392 Patricio Sanz-Félix Cuevas
+285,8058,11.132,False,False,CE-285 12 de Octubre-Minería
+669,8057,7.434,False,False,CE-669 Los Juarez - Sagredo
+200,8024,8.113,False,False,CE-200 Emerson-Av. Ejército Nacional
+533,8019,9.868,False,False,CE-533  Av Plan de San Luis - Eulalia Gúzman
+296,8012,6.943,False,False,CE-296 Diagonal San Antonio-Enrique Rébsamen
+230,7967,3.906,False,False,CE-230 Edgar Allan Poe - Carlos Dickens
+357,7961,1.245,False,False,CE-357 Matías Romero -Amores
+627,7944,1.726,False,False,CE-627 San Borja - Av. Universidad
+301,7920,9.255,False,False,CE-301 Luz Saviñón-Magdalena
+626,7920,4.075,False,False,CE-626 San Borja - Petén
+501,7896,13.651,False,True,CE-501 Plan de Guadalupe /Ferrocarril de Cuernavaca - Eligio Ancona
+470,7892,9.566,False,False,CE-470 Bahía de Las Palmas-Bahía de Todos Los Santos
+247,7850,12.557,False,False,CE-247 Herschel-Rousseau
+478,7835,9.783,False,False,CE-478 Laguna de Mayrán-Lago Chalco
+472,7791,15.33,False,True,CE-472 Bahía de Santa Bárbara-Bahía de Ballenas
+381,7784,3.462,False,False,CE-381 San Lorenzo-Manzanas
+161,7756,3.519,False,False,CE-161 Quintana Roo-Manzanillo
+320,7747,3.16,False,False,CE-320 Enrique Rébsamen-Luz Saviñón
+308,7742,5.16,False,False,CE-308 Nueva York-Arizona
+201,7734,6.745,False,False,CE-201 Lope de Vega-Av. Ejército Nacional
+614,7718,4.302,False,False,CE-614 Torres Adalid - Av. Cuauhtémoc
+496,7717,12.557,False,False,CE-496 Maestro Rural - José Parres
+556,7716,0.038,False,False,CE-556 Plaza Tlaxcoaque - Diagonal 20 de noviembre
+356,7702,2.245,False,False,CE-356 Matías Romero -Adolfo Prieto
+319,7695,4.538,False,False,CE-319 Diagonal San Antonio-Luz Saviñón
+331,7672,6.858,False,False,CE-331 Avenida 2-Calle 17
+394,7653,6.689,False,False,CE-394 Dr. Roberto Gayol-Félix Cuevas
+354,7646,2.189,False,False,CE-354 Boston-Av. Insurgentes
+511,7635,5.368,False,False,CE-511 Palestina - Egipto
+453,7567,16.094,False,True,CE-453 Pedregal-Teapa
+309,7557,2.472,False,False,CE-309 Pensilvania-Arizona
+420,7529,3.726,False,False,CE-420 María Luz Bringas-Oso
+493,7491,8.311,False,False,CE-493 Lago Tláhuac - Laguna de Guzmán
+505,7483,8.623,False,False,CE-505 Mar Negro - Mariano Escobedo
+91,7457,5.038,False,False,CE-091 Republica de Cuba-Allende
+221,7450,6.5,False,False,CE-221 Emilio Castelar-Presidente Masaryk
+306,7445,3.745,False,False,CE-306 Dakota-Minnesota
+590,7404,8.236,False,False,CE-590 Fernando - Isabel la Católica
+622,7399,5.745,False,False,CE-622 Fernando Montes de Oca - Eje 6 Sur
+612,7381,8.83,False,False,CE-612 Torres Adalid - Cumbres de Maltrata
+557,7379,9.028,False,False,CE-557 5 de Febrero - Fernando de Alva Ixtlilxochitl
+153,7377,3.557,False,False,CE-153 Manzanillo-Tlaxcala
+402,7373,1.887,False,False,CE-402 Uxmal-Municipio Libre
+603,7338,7.972,False,False,CE-603 Castilla - Eje 4 sur Xola
+570,7309,11.085,False,False,CE-570 Alfredo Chavero - Simón Bolívar
+610,7288,10.094,False,False,CE-610  Av. Víctor Hugo - Av. Niños Héroes de Chapultepec
+312,7267,11.019,False,False,CE-312 Avenida 2-Calle 7
+432,7237,3.396,False,False,CE-432 Carrillo Puerto-Avenida México-Coyoacan
+641,7213,6.575,False,False,CE-641 Sevilla - Av. Presidentes
+97,7212,2.349,False,False,CE-097 República de Salvador-Pino Suárez
+216,7193,10.792,False,False,CE-216 Alejandro Dumas-Horacio
+246,7193,7.774,False,False,CE-246 Leibnitz-Thiers
+363,7167,-0.066,False,False,CE-363 Holbein-Paulo Ucello
+487,7155,6.943,False,False,CE-487 Nopaltzin - Quetzalcoatl
+631,7153,7.962,False,False,CE-631 Miguel Laurent - Eje Central
+287,7139,8.311,False,False,CE-287 13 de Septiembre-Puente de la Morena
+148,7128,4.679,False,False,CE-148 Coahuila-Av. Cuauhtémoc
+352,7118,4.925,False,False,CE-352 Tintoreto-Giorgione
+304,7102,15.349,False,True,CE-304 Montecito-Dakota
+561,7099,3.321,False,False,CE-561 Dr. Jiménez - Dr. Lavista
+592,7090,5.047,False,False,CE-592 Cádiz - Eje Central Lázaro Cárdenas
+177,7068,4.557,False,False,CE-177 Benjamín Hill - Carlos Zetina
+617,7067,6.943,False,False,CE-617 Mitla - Eje 5 Sur
+298,7038,3.123,False,False,CE-298 Romero de Terreros-Gabriel Mancera
+371,7034,2.632,False,False,CE-371 Tlacoquemécatl-Capulín
+176,7023,46.34,False,True,CE-176 Av. Jesús García-Luis Donaldo Colosio
+325,7009,3.472,False,False,CE-325 Providencia -Avenida Del Valle
+709,6971,1.208,False,False,CE-709 Inglaterra - Antigua Taxqueña
+504,6940,10.038,False,False,CE-504 Mar Blanco - Calzada México Tacuba
+632,6930,6.443,False,False,CE-632 Victor Hugo - Sevilla
+540,6925,9.085,False,False,CE-540 Eucalipto - Ricardo Flores Magón
+663,6916,3.236,False,False,CE-663 Hortensia - Avenida Universidad
+462,6893,5.302,False,False,CE-462 Presa Falcón-Presa Danxhó
+604,6864,8.915,False,False,CE-604 Andalucía - Carteros
+336,6860,1.726,False,False,CE-336 San Borja-Cda. Dr. J. Bartolache
+278,6845,4.67,False,False,CE-278 Mier Y Pesado-Obrero Mundial
+705,6830,0.925,False,False,CE-705 Europa - Miguel Ángel de Quevedo
+660,6828,0.396,False,False,CE-660 Josefa Ortiz de Dominguez - Circuito Interior
+262,6822,2.425,False,False,CE-262 República de Cuba-República de Brasil
+451,6804,12.113,False,False,CE-451 Campos Elíseos-Goldsmith
+189,6794,5.519,False,False,CE-189 Gobernador Rafael Rebollar-Gobernador José Ceballos
+249,6793,10.623,False,False,CE-249 Shakespeare-Darwin
+360,6783,2.764,False,False,CE-360 Heriberto Frías-Matias Romero
+602,6731,6.189,False,False,CE-602 Correspondencia - Eje Central Lázaro Cárdenas
+522,6713,12.255,False,False,CE-522 Prol. Nueces - Av. Cuitlahuac
+396,6685,2.377,False,False,CE-396 Martin Mendalde-Felix Cuevas
+684,6678,6.0,False,False,CE-684 Vito Alessio Robles - Tecoyotitla
+683,6622,2.887,False,False,CE-683 Pedro Luis Ogazón-Insurgentes Sur
+88,6621,5.113,False,False,CE-088 2a Cerrada de 5 de Mayo - Palma
+341,6591,3.151,False,False,CE-341 San Borja-Avenida Cuauhtémoc
+579,6578,10.84,False,False,CE-579 Doctor Márquez - Privada Doctor Duran
+468,6528,13.113,False,False,CE-468 Lago Xochimilco-Av. Ejército Nacional
+615,6487,7.283,False,False,CE-615 Tajín - Universidad
+471,6481,7.189,False,False,CE-471 Bahía de Chachalacas-Bahía de Santa Bárbara
+102,6478,2.406,False,False,CE-102 Echeveste-Bolivar
+567,6474,10.462,False,False,CE-567 Doctor Martínez del Río - Doctor José Terrés
+318,6473,1.887,False,False,CE-318 Luz Saviñón-Amores
+598,6454,5.349,False,False,CE-598 Palenque - Cumbres de Maltrata
+606,6429,6.528,False,False,CE-606 Alfonso XIII - Aragón
+611,6420,5.821,False,False,CE-611 Miguel Negrete - Niños Héroes de Chapultepec
+263,6404,5.755,False,False,CE-263 Sadi Carnot - Gómez Farias
+294,6403,2.877,False,False,CE-294 Nicolás San Juan-Eje 4 Sur Xola
+428,6394,3.726,False,False,CE-428  Prolongación Uxmal-Av. Popocatépetl (Eje 8)
+572,6378,11.094,False,False,CE-572 Manuel J. Othón - José T. Cuellar
+452,6368,3.981,False,False,CE-452 Leibnitz-Av. Ejercito Nacional
+366,6355,0.085,False,False,CE-366 Porfirio Díaz-Augusto Rodin
+313,6340,1.311,False,False,CE-313 Pensilvania-Oklahoma
+469,6339,7.113,False,False,CE-469 Bahía de la Concepción-Bahía de Todos Los Santos
+198,6333,4.689,False,False,CE-198 Sócrates-Ejército Nacional
+601,6286,7.642,False,False,CE-601 Navarra - Fernando
+424,6282,0.736,False,False,CE-424 Amores-José María Rico (Eje 8)
+214,6239,9.151,False,False,CE-214 Platón-Horacio
+634,6200,9.802,False,False,CE-634 Rumania - Víctor Hugo
+454,6191,12.123,False,False,CE-454 Montes Urales-Monte Pelvoux
+445-446,6185,4.962,False,False,CE-445-446 Riff-Avenida Río Churubusco
+245,6144,5.585,False,False,CE-245 Lago Onega-Av. Ejército Nacional
+413,6128,0.245,False,False,CE-413 Parroquia-Avenida Coyoacán
+679,6104,3.632,False,False,CE-679 Olivo - Tecoyotitla
+395,6078,0.566,False,False,CE-395 San Lorenzo-Martín Mendalde
+229,6053,5.387,False,False,CE-229 Carlos Dickens-Séneca
+373,6016,1.491,False,False,CE-373 Pilares-Gabriel Mancera
+640,6014,6.632,False,False,CE-640 Odesa - Bulgaria
+580,6005,8.557,False,False,CE-580 Antonio Solís - Bolívar
+530,5972,10.057,False,False,CE-530  Membrillo - Cda. Nueces
+558,5969,3.113,False,False,CE-558 Chimalpopoca - Simón Bolívar
+293,5963,1.509,False,False,CE-293 Mier y Pesado-Eje 4 Sur Xola
+347,5948,2.566,False,False,CE-347 Pennsylvania-Maximino Avila Camacho
+324,5943,2.0,False,False,CE-324 Amores-Avenida Eugenia
+265,5932,7.991,False,False,CE-265 Mina - Jesús García
+387,5919,2.113,False,False,CE-387 Cadiz-Empresa
+244,5908,4.726,False,False,CE-244 Lago Victoria-Miguel de Cervantes Saavedra
+510,5844,3.0,False,False,CE-510 Egipto - Calle Norte 79 A
+696,5807,1.5,False,False,CE-696 México - Malintzin
+409,5781,5.17,False,False,CE-409 Azores - División Del Norte
+251,5778,5.142,False,False,CE-251 Goethe-Darwin
+589,5721,4.066,False,False,CE-589 Cádiz - Calzada de Tlalpan
+692,5707,-0.113,False,False,CE-692 Presidente Carranza - Francisco Sosa
+215,5687,6.943,False,False,CE-215 Edgar Alan Poe-Horacio
+283,5682,2.783,False,False,CE-283 Av. Coyoacán-Rafael Dondé
+605,5673,8.481,False,False,CE-605 5 de Febrero - Alfonso XIII
+529,5652,6.755,False,False,CE-529  Av Plan de San Luis - Calle Clavelinas
+528,5644,9.302,False,False,CE-528 Tlatilco - Av. Jardín
+514,5628,2.245,False,False,CE-514 José F. Gutiérrez - Invierno
+430,5627,6.547,False,False,CE-430 Tripoli-Av. Popocatépetl (Eje 8)
+109,5608,1.726,False,False,CE-109 Nezahualcóyotl-Isabel la Católica
+653,5583,3.906,False,False,CE-653 Londres - División del Norte
+500,5576,7.33,False,False,CE-500 Plan de Guadalupe /Ferrocarril de Cuernavaca - Juan Sarabia
+241,5573,3.472,False,False,CE-241 Ejército Nacional-Juan Vázquez de la Mella
+456,5531,14.33,False,True,CE-456 Alpes-Montes Escandinavos
+196,5513,8.811,False,False,CE-196 Lago Tanganica- Av. Ejército Nacional
+559,5491,10.189,False,False,CE-559 Fernando de Alva Ixtlilxochitl - Diagonal 20 de noviembre
+457,5478,8.547,False,False,CE-457 Av. Prado Norte-Explanada
+609,5476,10.557,False,False,CE-609 Romero - Calzada de Tlalpan
+636,5475,9.632,False,False,CE-636 Ajusco - Antillas
+695,5469,2.16,False,False,CE-695 Malintzin - Allende
+279,5466,1.245,False,False,CE-279 La Morena-Providencia
+497,5464,2.123,False,False,CE-497 Manuel Carpio - Plan de Ayala
+659,5454,1.726,False,False,CE-659  Madrid - Avenida Mexico
+506,5447,6.764,False,False,CE-506 Mar Mediterráneo - Mar Arábigo
+375,5405,1.16,False,False,CE-375 Tenayuca-División Del Norte
+429,5399,3.236,False,False,CE-429 Pirineos-Av. Popocatépetl (Eje 8)
+642,5385,6.066,False,False,CE-642 Repúblicas - Monrovia
+104,5382,2.368,False,False,CE-104 San Jerónimo-Isabel la Católica
+444,5377,1.877,False,False,CE-444 General Manuel Rincón-Agustín Gutierrez
+620,5368,7.104,False,False,CE-620 Fernando Montes de Oca - Priv. Lago
+531,5352,2.283,False,False,CE-531 Norte 67 - Poniente 44
+652,5347,-0.377,False,False,CE-652 Xicoténcatl - División del Norte
+416,5339,3.311,False,False,CE-416 Recreo-Parroquia
+414,5331,1.509,False,False,CE-414 Parroquia-José Ignacio Bartolache
+585,5329,8.34,False,False,CE-585 José Toribio Medina - Manuel Navarrete
+100,5321,3.236,False,False,CE-100 20 de Noviembre-Mesones
+503,5299,8.745,False,False,CE-503 Nextitla - Mar Egeo
+349,5297,2.33,False,False,CE-349 Augusto Rodin-Avenida San Antonio
+573,5288,11.321,False,False,CE-573 Fernando Ramírez - Isabel la Católica
+569,5286,9.689,False,False,CE-569 Gutiérrez Nájera - Bolívar
+93,5257,0.538,False,False,CE-093 Palma Norte-República de Cuba
+616,5253,4.264,False,False,CE-616 Petén - Eje 5 Sur
+482,5246,3.434,False,False,CE-482 Lago Xochimilco - Laguna de San Cristóbal
+89,5243,2.585,False,False,CE-089 República de Guatemala - Monte de Piedad
+649,5242,7.755,False,False,CE-649 Héroes del 47 - Calzada de Tlalpan
+639,5232,6.887,False,False,CE-639 Bulgaria - Rumania
+458,5232,7.566,False,False,CE-458 Montes Urales-Volcán
+619,5194,6.698,False,False,CE-619 Kiff - Rafael Solana Verduguillo
+348,5189,2.368,False,False,CE-348 Indiana-Avenida San Antonio
+512,5180,0.774,False,False,CE-512 Clavería - Floresta
+380,5158,0.179,False,False,CE-380 Moras-San Lorenzo
+708,5149,3.613,False,False,CE-708 Irlanda-Canada
+314,5148,3.094,False,False,CE-314 Nueva York-Louisiana
+122,5140,2.67,False,False,CE-122 José María Vértiz-Av. Dr. Río de la Loza
+667,5120,7.066,False,False,CE-667 Hermes - Mosqueta
+657,5068,1.274,False,False,CE-657 Madrid - Centenario
+532,5012,6.396,False,False,CE-532  Av. Biólogo Maximino Martínez - Camarones
+203,5011,6.274,False,False,CE-203 Tennyson-Av. Homero
+333,5007,1.613,False,False,CE-333 Georgia-Carolina
+645,4990,2.302,False,False,CE-645 Saratoga - Ajusco
+358,4971,1.991,False,False,CE-358 Nicolás San Juan-Matias Romero
+577,4967,-0.443,False,False,CE-577 Doctor Márquez - Doctor Jiménez
+637,4966,8.028,False,False,CE-637 Ajusco - Emperadores
+534,4961,8.453,False,False,CE-534 Tlatilco - Jazmín
+439,4948,1.698,False,False,CE-439 Amores-Avenida Coyoacán
+651,4914,2.038,False,False,CE-651 Héroes del 47 - División del Norte
+199,4914,6.726,False,False,CE-199 Anatole France-Av. Ejército Nacional
+689,4901,2.226,False,False,CE-689 G. Pérez Valenzuela - Salvador Novo
+227,4861,1.679,False,False,CE-227 Campos Elíseos-Periférico
+488,4859,8.075,False,False,CE-488 Huetzin - Cuitláhuac
+343,4832,3.151,False,False,CE-343 Enrique Rébsamen-División Del Norte
+436,4826,3.443,False,False,CE-436 Rodríguez Saro-Búfalo
+335,4771,4.764,False,False,CE-335 Magdalena-Ameyalco
+407,4744,2.16,False,False,CE-407  Prolongación Xochicalco-General Emiliano Zapata
+586,4667,1.726,False,False,CE-586 Bernardo Couto-Juan E. Hernández y Davalos
+297,4661,4.33,False,False,CE-297 Diagonal San Antonio-Enrique Rébsamen
+442,4626,0.132,False,False,CE-442  Real de Mayorazgo - Avenida México - Coyoacán
+417,4616,1.538,False,False,CE-417 Goya-Augusto Rodin
+202,4592,5.274,False,False,CE-202 Calderón de la Barca-Av. Homero
+535,4585,8.16,False,False,CE-535 Av. Jardín - Orquídea
+703,4568,0.274,False,False,CE-703 Miguel Hidalgo - Calzada General Anaya
+629,4566,1.481,False,False,CE-629 Tajín - Chichen Itzá
+509,4514,6.142,False,False,CE-509  Juárez - Venecia
+678,4481,10.575,False,False,CE-678 Francia - Tecoyotitla
+491,4476,6.877,False,False,CE-491 Colegio Salesiano - Lago Catemaco
+700,4463,2.142,False,False,CE-700 Abasolo - Miguel Hidalgo
+697,4447,-0.179,False,False,CE-697 Francisco Sosa - Tres Cruces
+517,4425,4.085,False,False,CE-517 Ignacio Allende - Clavería
+479,4397,2.472,False,False,CE-479 Lago Muritz-Av.Marina Nacional
+322,4358,4.311,False,False,CE-322 Heriberto Frías-Concepción Beistegui
+220,4357,8.651,False,False,CE-220 Plinio-Presidente Masaryk
+583,4345,6.481,False,False,CE-583 Ángel del Campo - 5 de Febrero
+646,4338,5.679,False,False,CE-646  Rumania - Av. Popocatépetl
+332,4300,4.783,False,False,CE-332 Calle 27-Avenida 3
+473,4283,8.566,False,False,CE-473 Bahía del Espíritu Santo-Bahía de Banderas
+361,4282,2.764,False,False,CE-361 Porfirio Díaz-Capulín
+682,4277,4.67,False,False,CE-682 Manuel M. Ponce - Fernando M. Villalpando
+536,4275,5.962,False,False,CE-536 Fresno - Eulalia Guzmán (Eje 2 Norte)
+537,4275,11.604,False,False,CE-537 Fresno - Clavel
+519,4230,6.33,False,False,CE-519 Poniente 58 - Cuitláhuac
+677,4225,5.33,False,False,CE-677  Juan Pablo II - Av. de los Insurgentes Sur
+656,4196,0.623,False,False,CE-656 Ignacio Allende - Paris
+680,4194,2.434,False,False,CE-680  Diego Becerra - Av. Revolución
+587,4180,2.981,False,False,CE-587 Jose Toribio Medina - Marcelino Davalos
+515,4133,4.226,False,False,CE-515 Tebas-C. Salónica
+698,4112,2.019,False,False,CE-698 Cerrada Zamora - Av. Miguel Ángel de Quevedo
+706,4102,8.491,False,False,CE-706 Canadá - Acolotitla
+415,4099,1.311,False,False,CE-415 San Francisco-Parroquia
+264-275,4089,10.415,False,False,CE-264-275 Héroes Ferrocarrileros - Jesús Garcia
+671,4060,4.264,False,False,CE-671 Plateros - Jose María Velasco
+105,4059,4.387,False,False,CE-105 San Jerónimo-5 de Febrero
+355,4057,3.623,False,False,CE-355 California-Sacramento
+213,4012,4.425,False,False,CE-213 Solón-Cicerón
+524,3997,6.906,False,False,CE-524 Malvón - Juan Sarabia
+423,3981,1.009,False,False,CE-423 Moras-José María Rico (Eje 8)
+521,3980,6.594,False,False,CE-521 Yuca - Clavelinas
+518,3958,8.717,False,False,CE-518 Heliópolis - Norte 79A
+339,3958,0.142,False,False,CE-339 Enrique Rébsamen-Avenida Eugenia
+658,3954,3.311,False,False,CE-658 Vicente Guerrero - Berlín
+702,3934,1.283,False,False,CE-702 Fernández Leal - Plaza de la Conchita
+674,3901,4.755,False,False,CE-674 Silvestre Revueltas - Macedonio Alcalá
+342,3891,2.198,False,False,CE-342 Pitágoras-Av. División del Norte
+643,3874,6.651,False,False,CE-643 Filipinas - Av. Pirineos
+581,3812,4.84,False,False,CE-581 José María Roa Bárcenas - San Antonio Abad
+655,3804,4.245,False,False,CE-655 Gomez Farias - Viena
+330,3779,6.604,False,False,CE-330 Calle 15-Avenida Patriotismo
+438,3758,1.953,False,False,CE-438 Adolfo Prieto-José María Olloqui
+607,3756,3.491,False,False,CE-607 Unión Postal - Calzada de Tlalpan
+654,3756,0.16,False,False,CE-654 Londres - San Pedro
+421,3751,4.396,False,False,CE-421 María Luz Bringas-Oso
+647,3723,4.632,False,False,CE-647 Antillas - Nevado
+525,3722,6.387,False,False,CE-525 Boldo - Tila
+701,3719,1.764,False,False,CE-701 Cuauhtémoc - Morelos
+483,3706,1.896,False,False,CE-483 Colegio Salesiano - Marina Nacional
+345,3652,1.104,False,False,CE-345 Patricio Sanz - Miraflores
+508,3634,7.104,False,False,CE-508 Libertad-C. José Sánchez Trujillo
+574,3512,9.491,False,False,CE-574 José María Roa Bárcenas - Simón Bolívar
+686,3496,3.057,False,False,CE-686 Vito Alessio Robles - Universidad
+240,3490,4.33,False,False,CE-240 Ejército Nacional-F.C. de Cuernavaca
+670,3472,3.547,False,False,CE-670 Felix Parra - Flamencos
+307,3409,2.67,False,False,CE-307 Minnesota-Dakota
+353,3405,1.604,False,False,CE-353 Carolina-Holbein
+346,3357,2.179,False,False,CE-346 San Francisco-Santa Margarita
+526,3349,8.104,False,False,CE-526 Toronjil - Mejorana
+362,3323,0.849,False,False,CE-362 Augusto Rodin-Alberto Balderas
+367,3288,0.802,False,False,CE-367 Boston -Augusto Rodin
+691,3257,0.67,False,False,CE-691 Melchor Ocampo - Dulce Olivia
+527,3179,7.915,False,False,CE-527 Boldo - Alcanfores
+94,3169,4.443,False,False,CE-094 Lic. Verdad-Moneda
+433,3143,1.075,False,False,CE-433 Jose María Olloqui-Lopéz Cotilla
+437,3143,3.321,False,False,CE-437 Moras-Comunal
+673,3121,4.934,False,False,CE-673 Miguel Noreña - José María Ibarrarán
+690,3103,1.151,False,False,CE-690 Tata Vasco - Av. Miguel Ángel de Quevedo
+704,3077,0.387,False,False,CE-704 Pacífico - Asia
+676,2909,3.104,False,False,CE-676  Ricardo Palmerín - Abundio Martínez
+699,2899,-0.623,False,False,CE-699 San Gregorio - Felipe Carrillo Puerto
+516,2689,3.811,False,False,CE-516 Texcoco - Nilo
+661,2686,1.179,False,False,CE-661 Madrid - Universidad
+90,2660,2.623,False,False,CE-090 José María Pino Suárez - Corregidora
+434,2494,1.151,False,False,CE-434 Jose María Olloqui-Amores
+650,2301,2.745,False,False,CE-650 Xicoténcatl- Prolongación Xicoténcatl
+707,2294,4.698,False,False,CE-707 Irlanda - División del Norte
+422,2280,1.547,False,False,CE-422 Búfalo-José María Rico (Eje 8)
+443,2227,0.151,False,False,CE-443 Bruno Traven-Golondrinas
+681,2123,3.594,False,False,CE-681 Guty Cárdenas - Ricardo Castro
+693,2115,2.623,False,False,CE-693 Xicoténcatl - Vicente Guerrero
+694,1776,0.736,False,False,CE-694 Ignacio Aldama - Centenario
+664,1401,2.066,False,False,CE-664 Hortensia - 2da cerrada de Minerva
+662,1390,0.84,False,False,CE-662 Manzano - Circuito Interior
+687,1360,0.651,False,False,CE-687 Francisco Sosa - Panzacola
+666,1336,2.132,False,False,CE-666 Moras - Naranjo
+665,1258,1.019,False,False,CE-665 Moras - Mango
+1000,35,0.283,False,False,

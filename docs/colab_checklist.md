@@ -137,3 +137,17 @@ Solo si los tiempos locales no alcanzan o se agrega algo pesado. El repositorio 
 - Tiempo estimado en CPU: unos 10 a 15 minutos (dos XGBoost, regresión lineal y baselines). Con `USAR_MLP = True` suma varios minutos más.
 - En Colab: sube a Drive `src/`, el notebook, `data/processed/stations_geo.csv`, `data/processed/busqueda_hiperparametros.csv` y los CSV de `data/raw/` (o los parquet de `data/processed/cache_mensual/`). `MM.configurar_dispositivo()` detecta la GPU y XGBoost usa `cuda`.
 - Ensayo sin octubre: en la celda de configuración, descomentar la línea que usa la semana del 21 al 27 de septiembre.
+
+# Notebook 12 (búsqueda ampliada de hiperparámetros, GPU)
+
+Carpeta en Google Drive: `Mi unidad/ecobici-demanda/` con exactamente estos archivos:
+
+| Archivo | Tamaño |
+|---|---|
+| `notebooks/12_busqueda_ampliada_gpu.ipynb` | pequeño |
+| `src/modelo.py` | pequeño |
+| `data/processed/trips_clean.parquet` | 425 MB |
+| `data/processed/stations_geo.csv` | 73 KB |
+| `data/processed/busqueda_hiperparametros.csv` | 1 KB |
+
+Entorno: GPU T4, RAM estándar. Salidas en `data/processed/`: `busqueda_hiperparametros_ampliada.csv` y `resultados_busqueda_ampliada.csv`.

@@ -1,0 +1,4 @@
+candidato,arboles,RMSE,MAE,Sesgo,segundos,learning_rate,max_depth,subsample,colsample_bytree,min_child_weight,objective,reg_lambda,gamma
+v1 (original),374,2.5027,1.4237,-0.1834,13.0,0.1,8,1.0,0.8,20,count:poisson,,
+ampliada #1,22,2.5284,1.4522,-0.1832,1.5,0.15,10,1.0,1.0,20,reg:squarederror,1.0,0.5
+ampliada #2,439,2.5156,1.4256,-0.197,36.3,0.03,12,0.6,0.8,5,count:poisson,1.0,0.5

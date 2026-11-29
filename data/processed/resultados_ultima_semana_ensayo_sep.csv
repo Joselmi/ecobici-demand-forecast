@@ -1,0 +1,6 @@
+semana_inicio,modelo,RMSE,MAE,Sesgo,demanda_real,Sesgo_%_de_demanda
+2026-09-21,XGBoost reentrenado,2.4208,1.423,-0.2215,3.194,-6.9361
+2026-09-21,XGBoost congelado,2.4434,1.4249,-0.218,3.194,-6.8251
+2026-09-21,Promedio histórico,2.4473,1.4408,-0.0926,3.194,-2.8998
+2026-09-21,Regresión lineal,2.5541,1.529,-0.1847,3.194,-5.7822
+2026-09-21,Media 4 semanas,2.5816,1.5158,-0.2273,3.194,-7.1154
