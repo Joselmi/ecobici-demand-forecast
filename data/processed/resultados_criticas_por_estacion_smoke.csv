@@ -1,0 +1,9 @@
+definición,modelo,filas,demanda_media,RMSE,MAE,Sesgo,Sesgo_%_de_demanda
+por volumen,Promedio histórico,13056,7.3243,4.6103,2.698,-0.3601,-4.9165
+por volumen,XGBoost global,13056,7.3243,4.6861,2.6821,-0.3715,-5.0718
+por volumen,"XGBoost, un modelo para todas las críticas",13056,7.3243,4.7239,2.6994,-0.3341,-4.5613
+por volumen,"XGBoost, un modelo por estación",13056,7.3243,5.3042,2.9575,-0.6402,-8.7401
+por déficit,Promedio histórico,13056,5.4238,4.2214,2.2491,-0.3364,-6.2023
+por déficit,XGBoost global,13056,5.4238,4.3485,2.2375,-0.3322,-6.1241
+por déficit,"XGBoost, un modelo para todas las críticas",13056,5.4238,4.3487,2.2491,-0.3203,-5.9061
+por déficit,"XGBoost, un modelo por estación",13056,5.4238,4.9574,2.4715,-0.6049,-11.1525

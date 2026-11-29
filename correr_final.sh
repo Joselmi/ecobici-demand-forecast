@@ -40,6 +40,9 @@ correr 10_sesgo_por_hora_mes final REHACER=1
 # 3. Semana de prueba. Ensayo con septiembre (21 al 27), que siempre se puede correr
 correr 11_ultima_semana ensayo_sep INICIO_PRUEBA=2026-09-21 CORTE_CONGELADO=2026-08-31 ETIQUETA=ensayo_sep
 
+# 3b. Un modelo propio por estación crítica (unos minutos; ya no hace falta el ensayo para correrlo)
+correr 13_modelo_por_estacion_critica final
+
 # 4. Semana real de octubre (19 al 25), solo si ya está el archivo del mes
 if [ -f ../data/raw/2026-10.csv ]; then
   correr 11_ultima_semana oct INICIO_PRUEBA=2026-10-19 CORTE_CONGELADO=2026-09-30 ETIQUETA=oct
