@@ -1,0 +1,503 @@
+sistema,nombre,linea,tipo,lat,lon
+Metrobús,Aeropuerto T1,04,,19.435307,-99.083666
+Metrobús,Aeropuerto T2,04,,19.421476,-99.07725
+Metrobús,Delegación Cuauhtémoc,04,Intermedia,19.442594,-99.152416
+Metrobús,Delegación Cuauhtémoc,04,Intermedia,19.442136,-99.152454
+Metrobús,México Tenochtitlan,04,Intermedia,19.439025,-99.153269
+Metrobús,México Tenochtitlan,04,Intermedia,19.438641,-99.153457
+Metrobús,Plaza de la República,04,Intermedia,19.436804,-99.154138
+Metrobús,Plaza de la República,04,Intermedia,19.437128,-99.153982
+Metrobús,Amajac,04,Transbordo,19.434159,-99.153532
+Metrobús,Amajac,04,Transbordo,19.435014,-99.153371
+Metrobús,Defensoría Pública,04,Intermedia,19.433364,-99.151011
+Metrobús,Defensoría Pública,04,Intermedia,19.433106,-99.15063
+Metrobús,Vocacional 5,04,Intermedia,19.431589,-99.150217
+Metrobús,Vocacional 5,04,Intermedia,19.431756,-99.150952
+Metrobús,Juárez,04,Transbordo,19.431305,-99.148387
+Metrobús,Juárez,04,Transbordo,19.43126,-99.147744
+Metrobús,Mercados San Juan,04,Intermedia,19.430607,-99.143549
+Metrobús,Mercados San Juan,04,Intermedia,19.430772,-99.144654
+Metrobús,Eje Central,04,Intermedia,19.430334,-99.141929
+Metrobús,Eje Central,04,Intermedia,19.430304,-99.140797
+Metrobús,El Salvador,04,Intermedia,19.429874,-99.138538
+Metrobús,El Salvador,04,Intermedia,19.430071,-99.139418
+Metrobús,Isabel La Católica,04,Intermedia,19.429616,-99.137009
+Metrobús,Isabel La Católica,04,Intermedia,19.429692,-99.136586
+Metrobús,20 de Noviembre,04,Intermedia,19.429201,-99.134167
+Metrobús,Museo de la Ciudad,04,Intermedia,19.429029,-99.13289
+Metrobús,Pino Suárez,04,Intermedia,19.426661,-99.132782
+Metrobús,Las Cruces,04,Intermedia,19.426155,-99.129918
+Metrobús,San Pablo,04,Intermedia,19.425533,-99.130771
+Metrobús,La Merced,04,Intermedia,19.425639,-99.125916
+Metrobús,Mercado de Sonora Sur,04,Intermedia,19.4231,-99.126742
+Metrobús,Cecilio Robelo,04,Intermedia,19.425174,-99.11987
+Metrobús,Cecilio Robelo,04,Intermedia,19.425483,-99.119044
+Metrobús,Ing. Eduardo Molina,04,Intermedia,19.427177,-99.116228
+Metrobús,Hospital Balbuena,04,Intermedia,19.425098,-99.116153
+Metrobús,Moctezuma,04,Transbordo,19.426894,-99.111979
+Metrobús,Terminal San Lázaro,04,,19.430911,-99.115171
+Metrobús,Terminal San Lázaro,04,,19.431116,-99.115428
+Metrobús,Archivo General de la Nación,04,Transbordo,19.435363,-99.115176
+Metrobús,Archivo General de la Nación,04,Transbordo,19.434968,-99.114618
+Metrobús,Morelos,04,Intermedia,19.435813,-99.119001
+Metrobús,Morelos,04,Intermedia,19.435788,-99.118245
+Metrobús,Ferrocarril de Cintura,04,Intermedia,19.436,-99.121614
+Metrobús,Ferrocarril de Cintura,04,Intermedia,19.436142,-99.120809
+Metrobús,Mixcalco,04,Intermedia,19.436357,-99.123413
+Metrobús,Mixcalco,04,Intermedia,19.436324,-99.124156
+Metrobús,Teatro del Pueblo,04,Intermedia,19.436769,-99.127622
+Metrobús,Teatro del Pueblo,04,Intermedia,19.43685,-99.127042
+Metrobús,República de Argentina,04,Intermedia,19.437406,-99.131999
+Metrobús,República de Argentina,04,Intermedia,19.437356,-99.131194
+Metrobús,República de Chile,04,Intermedia,19.437965,-99.135896
+Metrobús,República de Chile,04,Intermedia,19.437884,-99.135025
+Metrobús,Teatro Blanquita,04,Intermedia,19.438636,-99.139973
+Metrobús,Teatro Blanquita,04,Intermedia,19.438428,-99.139085
+Metrobús,Bellas Artes,04,Intermedia,19.436405,-99.141717
+Metrobús,Bellas Artes,04,Intermedia,19.436407,-99.141821
+Metrobús,Hidalgo,04,Transbordo,19.437298,-99.14615
+Metrobús,Hidalgo,04,Transbordo,19.43728,-99.146212
+Metrobús,Museo San Carlos,04,Intermedia,19.438274,-99.150783
+Metrobús,Museo San Carlos,04,Intermedia,19.438226,-99.150603
+Metrobús,Buenavista,04,Terminal / Transbordo,19.444863,-99.152271
+Metrobús,Pantitlán,04,Terminal,19.417065,-99.073454
+Metrobús,Calle 6,04,Intermedia,19.421148,-99.058398
+Metrobús,Alameda Oriente,04,Terminal,19.430752,-99.05327
+Metrobús,Mercado de Sonora,04,Intermedia,19.423241,-99.123411
+Metrobús,Pino Suárez Sur,04,Intermedia,19.426095,-99.133785
+Metrobús,Dep. 18 de Marzo,01,Transbordo,19.486285,-99.124532
+Metrobús,Eúzkaro,01,Intermedia,19.482519,-99.127632
+Metrobús,Potrero,01,Intermedia,19.476638,-99.132468
+Metrobús,La Raza,01,Transbordo,19.4687,-99.138987
+Metrobús,Circuito,01,Transbordo,19.462613,-99.144007
+Metrobús,San Simón,01,Intermedia,19.459633,-99.146424
+Metrobús,Manuel González,01,Intermedia,19.456736,-99.149389
+Metrobús,Buenavista,01,Transbordo,19.446838,-99.153131
+Metrobús,El Chopo,01,Intermedia,19.443345,-99.154411
+Metrobús,Revolución,01,Intermedia,19.440353,-99.15541
+Metrobús,Plaza de la República,01,Transbordo,19.436046,-99.157319
+Metrobús,Reforma,01,Transbordo,19.432899,-99.158715
+Metrobús,Hamburgo,01,Transbordo,19.427524,-99.161235
+Metrobús,Insurgentes,01,Terminal,19.423721,-99.162884
+Metrobús,Durango,01,Intermedia,19.419933,-99.164056
+Metrobús,Álvaro Obregón,01,Intermedia,19.416551,-99.165056
+Metrobús,Sonora,01,Intermedia,19.413272,-99.166124
+Metrobús,Campeche,01,Intermedia,19.409769,-99.167266
+Metrobús,Chilpancingo,01,Intermedia,19.406579,-99.168305
+Metrobús,Nuevo León,01,Transbordo,19.402043,-99.169784
+Metrobús,La Piedad,01,Transbordo,19.39797,-99.171111
+Metrobús,Polifórum,01,Transbordo,19.393299,-99.172625
+Metrobús,Nápoles,01,Transbordo,19.389691,-99.173794
+Metrobús,Colonia del Valle,01,Transbordo,19.385686,-99.175092
+Metrobús,Cd. de los Deportes,01,Intermedia,19.382452,-99.17614
+Metrobús,Parque Hundido,01,Intermedia,19.379587,-99.177068
+Metrobús,Félix Cuevas,01,Intermedia,19.374253,-99.178797
+Metrobús,Río Churubusco,01,Intermedia,19.36878,-99.18057
+Metrobús,Teatro de los Insurgentes,01,Intermedia,19.364926,-99.181825
+Metrobús,José María Velasco,01,Intermedia,19.361759,-99.18285
+Metrobús,Francia,01,Intermedia,19.358476,-99.183912
+Metrobús,Olivo,01,Intermedia,19.354627,-99.185157
+Metrobús,Altavista,01,Intermedia,19.350904,-99.186356
+Metrobús,La Bombilla,01,Intermedia,19.346819,-99.187726
+Metrobús,Doctor Gálvez,01,Terminal,19.340707,-99.190037
+Metrobús,Cd. Universitaria,01,Intermedia,19.322947,-99.188473
+Metrobús,C.C.U.,01,Intermedia,19.315162,-99.187527
+Metrobús,Perisur,01,Intermedia,19.30411,-99.186127
+Metrobús,Villa Olímpica,01,Intermedia,19.299092,-99.185515
+Metrobús,Corregidora,01,Intermedia,19.29407,-99.181032
+Metrobús,Ayuntamiento,01,Intermedia,19.292595,-99.177537
+Metrobús,Fuentes Brotantes,01,Intermedia,19.288104,-99.174598
+Metrobús,Santa Úrsula,01,Intermedia,19.283263,-99.175301
+Metrobús,La Joya,01,Intermedia,19.280322,-99.169993
+Metrobús,El Caminero,01,Terminal,19.279314,-99.169078
+Metrobús,Tacubaya,02,Terminal,19.401995,-99.187008
+Metrobús,Parque Lira,02,Intermedia,19.407793,-99.189104
+Metrobús,Antonio Maceo,02,Intermedia,19.404875,-99.185901
+Metrobús,De la Salle,02,Intermedia,19.40759,-99.183509
+Metrobús,Patriotismo,02,Intermedia,19.405567,-99.177371
+Metrobús,Escandón,02,Intermedia,19.40441,-99.173829
+Metrobús,Nuevo León,02,Transbordo,19.403501,-99.170408
+Metrobús,Viaducto,02,Intermedia,19.401315,-99.168093
+Metrobús,Amores,02,Intermedia,19.396878,-99.163816
+Metrobús,Etiopía,02,Terminal / Transbordo,19.395841,-99.155002
+Metrobús,Doctor Vértiz,02,Intermedia,19.395608,-99.151708
+Metrobús,Centro SCOP,02,Intermedia,19.395248,-99.146756
+Metrobús,Álamos,02,Intermedia,19.394753,-99.142943
+Metrobús,Xola,02,Intermedia,19.394365,-99.140251
+Metrobús,Las Américas,02,Intermedia,19.393459,-99.134349
+Metrobús,Andrés Molina Enríquez,02,Intermedia,19.397677,-99.1297
+Metrobús,La Viga,02,Intermedia,19.398065,-99.124562
+Metrobús,Coyuya,02,Intermedia,19.398283,-99.116782
+Metrobús,Metro Coyuya,02,Transbordo,19.398329,-99.113465
+Metrobús,Canela,02,Intermedia,19.397849,-99.109338
+Metrobús,Tlacotal,02,Intermedia,19.397219,-99.103911
+Metrobús,Goma,02,Intermedia,19.396891,-99.100007
+Metrobús,Iztacalco,02,Intermedia,19.396547,-99.095958
+Metrobús,UPIICSA,02,Intermedia,19.393935,-99.090392
+Metrobús,El Rodeo,02,Intermedia,19.391661,-99.08708
+Metrobús,Río Tecolutla,02,Intermedia,19.389056,-99.08315
+Metrobús,Río Mayo,02,Intermedia,19.386962,-99.080024
+Metrobús,Rojo Gómez,02,Intermedia,19.384509,-99.076367
+Metrobús,Río Frío,02,Intermedia,19.387628,-99.074281
+Metrobús,Del Moral,02,Intermedia,19.384197,-99.07092
+Metrobús,Leyes de Reforma,02,Intermedia,19.38347,-99.06582
+Metrobús,CCH Oriente,02,Intermedia,19.383327,-99.060792
+Metrobús,Const. de Apatzingán,02,Intermedia,19.389031,-99.059848
+Metrobús,Canal de San Juan,02,Intermedia,19.396711,-99.056548
+Metrobús,Gral. Antonio de León,02,Intermedia,19.385381,-99.051734
+Metrobús,Nicolás Bravo,02,Intermedia,19.393495,-99.050925
+Metrobús,Tepalcates,02,Terminal,19.390768,-99.047613
+Metrobús,Tenayuca,03,Terminal,19.528617,-99.170111
+Metrobús,S. J. de la Escalera,03,Intermedia,19.522719,-99.165555
+Metrobús,Progreso Nacional,03,Intermedia,19.519688,-99.163772
+Metrobús,Tres Anegas,03,Intermedia,19.515505,-99.161933
+Metrobús,Júpiter,03,Intermedia,19.508614,-99.159236
+Metrobús,La Patera,03,Intermedia,19.503664,-99.157267
+Metrobús,Poniente 146,03,Intermedia,19.499986,-99.155885
+Metrobús,Montevideo,03,Transbordo,19.496106,-99.154457
+Metrobús,Poniente 134,03,Intermedia,19.492688,-99.153171
+Metrobús,Poniente 128,03,Intermedia,19.489546,-99.151956
+Metrobús,M. de las Salinas,03,Intermedia,19.483882,-99.149859
+Metrobús,Coltongo,03,Intermedia,19.479851,-99.148327
+Metrobús,Cuitláhuac,03,Intermedia,19.474151,-99.14616
+Metrobús,Héroe de Nacozari,03,Intermedia,19.471162,-99.145039
+Metrobús,Hospital La Raza,03,Intermedia,19.46799,-99.143846
+Metrobús,La Raza,03,Terminal / Transbordo,19.467326,-99.140952
+Metrobús,Circuito,03,Transbordo,19.463293,-99.144062
+Metrobús,Tolnahuác,03,Intermedia,19.45989,-99.144064
+Metrobús,Tlatelolco,03,Intermedia,19.455559,-99.145046
+Metrobús,R. Flores Magón,03,Intermedia,19.451782,-99.145904
+Metrobús,Guerrero,03,Intermedia,19.446029,-99.147212
+Metrobús,Buenavista III,03,Terminal,19.445749,-99.152155
+Metrobús,Mina,03,Intermedia,19.440584,-99.148547
+Metrobús,Hidalgo,03,Transbordo,19.436006,-99.147214
+Metrobús,Juárez,03,Transbordo,19.43129,-99.148032
+Metrobús,Balderas,03,Terminal,19.428066,-99.148739
+Metrobús,Cuauhtémoc,03,Intermedia,19.424959,-99.153702
+Metrobús,Jardín Pushkin,03,Intermedia,19.420399,-99.154084
+Metrobús,Hospital General,03,Intermedia,19.414436,-99.154559
+Metrobús,Doctor Márquez,03,Intermedia,19.411111,-99.154845
+Metrobús,Centro Médico,03,Intermedia,19.407273,-99.155127
+Metrobús,Obrero Mundial,03,Intermedia,19.40106,-99.155602
+Metrobús,Etiopía,03,Transbordo,19.396997,-99.155902
+Metrobús,Luz Saviñón,03,Intermedia,19.391593,-99.156346
+Metrobús,Eugenia,03,Intermedia,19.385954,-99.157227
+Metrobús,División del Norte,03,Intermedia,19.380505,-99.158744
+Metrobús,Miguel Laurent,03,Intermedia,19.374837,-99.16023
+Metrobús,Pueblo Sta. Cruz Atoyac,03,Terminal,19.371569,-99.161009
+Metrobús,Río de Los Remedios,05,Terminal,19.507111,-99.085935
+Metrobús,314 M. New's Divine,05,Intermedia,19.500606,-99.088728
+Metrobús,5 de Mayo,05,Intermedia,19.49709,-99.090178
+Metrobús,Vasco de Quiroga,05,Intermedia,19.493296,-99.091783
+Metrobús,El Coyol,05,Intermedia,19.487538,-99.094176
+Metrobús,Preparatoria 3,05,Intermedia,19.483362,-99.096009
+Metrobús,San Juan de Aragón,05,Transbordo,19.479869,-99.097506
+Metrobús,Río de Guadalupe,05,Intermedia,19.476028,-99.099117
+Metrobús,Talismán,05,Intermedia,19.471017,-99.101243
+Metrobús,Victoria,05,Intermedia,19.467342,-99.102797
+Metrobús,Oriente 101,05,Intermedia,19.460975,-99.105486
+Metrobús,Río Santa Coleta,05,Intermedia,19.456059,-99.107493
+Metrobús,Río Consulado,05,Intermedia,19.453665,-99.108447
+Metrobús,Canal del Norte,05,Intermedia,19.449686,-99.110357
+Metrobús,Deportivo E. Molina,05,Intermedia,19.444699,-99.112175
+Metrobús,Mercado Morelos,05,Intermedia,19.441324,-99.11344
+Metrobús,San Lázaro,05,Terminal / Transbordo,19.430822,-99.115276
+Metrobús,Moctezuma,05,Transbordo,19.425586,-99.111474
+Metrobús,Venustiano Carranza,05,Intermedia,19.418374,-99.112219
+Metrobús,Av. del Taller,05,Intermedia,19.412935,-99.112782
+Metrobús,Mixiuhca,05,Intermedia,19.407866,-99.113327
+Metrobús,Hospital Gral. Troncoso,05,Intermedia,19.405456,-99.11357
+Metrobús,Metro Coyuya,05,Transbordo,19.39939,-99.113534
+Metrobús,Recreo,05,Intermedia,19.393851,-99.11361
+Metrobús,Oriente 116,05,Intermedia,19.390265,-99.112658
+Metrobús,Colegio de Bachilleres 3,05,Intermedia,19.386324,-99.111662
+Metrobús,Canal Apatlaco,05,Intermedia,19.382887,-99.110889
+Metrobús,Apatlaco,05,Intermedia,19.378058,-99.109073
+Metrobús,Aculco,05,Intermedia,19.374875,-99.107975
+Metrobús,Churubusco Ote.,05,Intermedia,19.371595,-99.107861
+Metrobús,Escuadrón 201,05,Intermedia,19.366043,-99.109192
+Metrobús,Atanasio G. Sarabia,05,Intermedia,19.361257,-99.110284
+Metrobús,Ermita-Iztapalapa,05,Intermedia,19.356628,-99.111336
+Metrobús,Ganaderos,05,Intermedia,19.351575,-99.110918
+Metrobús,Pueblo de los Reyes,05,Intermedia,19.347978,-99.111341
+Metrobús,Barrio San Antonio,05,Intermedia,19.343126,-99.112436
+Metrobús,Calz. Taxqueña,05,Intermedia,19.338755,-99.112997
+Metrobús,Cafetales,05,Intermedia,19.333724,-99.113149
+Metrobús,ESIME Culhuacán,05,Intermedia,19.329211,-99.113537
+Metrobús,Manuela Sáenz,05,Intermedia,19.324207,-99.113966
+Metrobús,La Virgen,05,Intermedia,19.320675,-99.113623
+Metrobús,Tepetlapa,05,Intermedia,19.316342,-99.111627
+Metrobús,Las Bombas,05,Intermedia,19.311838,-99.11067
+Metrobús,Vista Hermosa,05,Intermedia,19.306812,-99.111791
+Metrobús,Calz. del Hueso,05,Intermedia,19.301572,-99.113346
+Metrobús,Cañaverales,05,Intermedia,19.295545,-99.114473
+Metrobús,Muyuguarda,05,Intermedia,19.285059,-99.115541
+Metrobús,Circuito Cuemanco,05,Intermedia,19.281407,-99.116693
+Metrobús,DIF Xochimilco,05,Intermedia,19.278191,-99.117662
+Metrobús,Preparatoria 1,05,Terminal,19.273374,-99.120796
+Metrobús,El Rosario,06,Terminal,19.507166,-99.199546
+Metrobús,C. de Bachilleres 1,06,Intermedia,19.511637,-99.197315
+Metrobús,De Las Culturas,06,Intermedia,19.510945,-99.192605
+Metrobús,F.F.C.C. Nacionales,06,Intermedia,19.504873,-99.188598
+Metrobús,UAM Azcapotzalco,06,Intermedia,19.504009,-99.183987
+Metrobús,Tecnoparque,06,Intermedia,19.502473,-99.178876
+Metrobús,Norte 59,06,Intermedia,19.497622,-99.165554
+Metrobús,Norte 45,06,Intermedia,19.496347,-99.159748
+Metrobús,Montevideo,06,Transbordo,19.494875,-99.153059
+Metrobús,Lindavista-Vallejo,06,Intermedia,19.493776,-99.148039
+Metrobús,Instituto del Petróleo,06,Intermedia,19.493146,-99.145171
+Metrobús,San Bartolo,06,Intermedia,19.491964,-99.139111
+Metrobús,I.P.N.,06,Terminal,19.490432,-99.132654
+Metrobús,Riobamba,06,Intermedia,19.488651,-99.127899
+Metrobús,Dep. 18 de Marzo,06,Transbordo,19.486602,-99.122398
+Metrobús,La Villa,06,Intermedia,19.485428,-99.119604
+Metrobús,De Los Misterios,06,Transbordo,19.487207,-99.117945
+Metrobús,Hospital Infantil La Villa,06,Transbordo,19.488036,-99.114704
+Metrobús,Gustavo A. Madero,06,Transbordo,19.483891,-99.112344
+Metrobús,Martín Carrera,06,Intermedia,19.482038,-99.105335
+Metrobús,Hospital General La Villa,06,Intermedia,19.480368,-99.101188
+Metrobús,San Juan de Aragón,06,Transbordo,19.478759,-99.097174
+Metrobús,Gran Canal,06,Intermedia,19.477095,-99.092933
+Metrobús,Casas Alemán,06,Intermedia,19.474322,-99.088367
+Metrobús,Pueblo San Juan de Aragón,06,Intermedia,19.471005,-99.086361
+Metrobús,Loreto Fabela,06,Intermedia,19.467398,-99.080982
+Metrobús,482,06,Intermedia,19.466864,-99.075526
+Metrobús,414,06,Intermedia,19.468435,-99.0716
+Metrobús,416 Poniente,06,Intermedia,19.472519,-99.07938
+Metrobús,416 Oriente,06,Intermedia,19.471139,-99.070912
+Metrobús,Deportivo Los Galeana,06,Intermedia,19.478461,-99.078047
+Metrobús,Ampliación Providencia,06,Intermedia,19.479847,-99.075298
+Metrobús,Volcán de Fuego,06,Intermedia,19.476969,-99.072522
+Metrobús,La Pradera,06,Intermedia,19.473134,-99.068673
+Metrobús,C. de Bachilleres 9,06,Intermedia,19.469795,-99.065002
+Metrobús,Francisco Morazán,06,Intermedia,19.467048,-99.061834
+Metrobús,Villa de Aragón,06,Terminal,19.464922,-99.059518
+Metrobús,Indios Verdes,07,Terminal / Transbordo,19.49304,-99.121013
+Metrobús,Hospital Infantil La Villa,07,Terminal / Transbordo,19.487278,-99.113784
+Metrobús,De Los Misterios,07,Transbordo,19.486992,-99.117923
+Metrobús,Gustavo A. Madero,07,Transbordo,19.483548,-99.113928
+Metrobús,Garrido,07,Intermedia,19.483248,-99.11935
+Metrobús,Av. Talismán,07,Intermedia,19.478675,-99.121078
+Metrobús,Necaxa,07,Intermedia,19.475376,-99.122318
+Metrobús,Excélsior,07,Intermedia,19.471194,-99.123886
+Metrobús,Robles Domínguez,07,Intermedia,19.467758,-99.125178
+Metrobús,Clave,07,Intermedia,19.464647,-99.126347
+Metrobús,Misterios,07,Intermedia,19.461755,-99.127438
+Metrobús,Mercado Beethoven,07,Intermedia,19.457325,-99.129125
+Metrobús,Peralvillo,07,Intermedia,19.453119,-99.130862
+Metrobús,Tres Culturas,07,Intermedia,19.450602,-99.132827
+Metrobús,Glorieta Cuitláhuac,07,Intermedia,19.447377,-99.135632
+Metrobús,Garibaldi M. Lagunilla,07,Intermedia,19.444391,-99.138972
+Metrobús,Glorieta Violeta,07,Intermedia,19.440482,-99.143264
+Metrobús,Hidalgo,07,Transbordo,19.437294,-99.146803
+Metrobús,El Caballito,07,Intermedia,19.435591,-99.1495
+Metrobús,Amajac,07,Transbordo,19.433758,-99.153336
+Metrobús,París,07,Intermedia,19.432503,-99.15597
+Metrobús,Reforma,07,Transbordo,19.431253,-99.158628
+Metrobús,Hamburgo,07,Transbordo,19.429635,-99.162052
+Metrobús,Ahuehuete,07,Intermedia,19.42826,-99.164974
+Metrobús,El Ángel,07,Intermedia,19.426566,-99.168581
+Metrobús,La Diana,07,Intermedia,19.425136,-99.171648
+Metrobús,Chapultepec,07,Intermedia,19.423892,-99.174289
+Metrobús,Gandhi,07,Intermedia,19.424,-99.180435
+Metrobús,Antropología,07,Intermedia,19.424689,-99.184925
+Metrobús,Auditorio,07,Intermedia,19.426094,-99.194201
+Metrobús,Campo Marte,07,Terminal,19.426887,-99.19936
+Metrobús,Indios Verdes,01,,19.496853,-99.119713
+Metrobús,Buenavista II,01,Terminal,19.446395,-99.152059
+Metrobús,Archivo General,05,,19.437195,-99.114408
+Metro,Pantitlán,01,Terminal / Transbordo,19.416334,-99.074736
+Metro,Zaragoza,01,Intermedia,19.41192,-99.082289
+Metro,Gomez Farías,01,Intermedia,19.416478,-99.09021
+Metro,Boulevard Puerto Aéreo,01,Intermedia,19.419942,-99.096259
+Metro,Balbuena,01,Intermedia,19.423355,-99.102774
+Metro,Moctezuma,01,Intermedia,19.426854,-99.109799
+Metro,San Lázaro,01,Transbordo,19.430059,-99.114261
+Metro,Candelaria,01,Transbordo,19.42954,-99.12091
+Metro,Merced,01,Intermedia,19.425488,-99.125025
+Metro,Pino Suárez,01,Transbordo,19.425923,-99.132639
+Metro,Isabel La Católica,01,Intermedia,19.426394,-99.13783
+Metro,Salto del Agua,01,Transbordo,19.426948,-99.143406
+Metro,Balderas,01,Transbordo,19.426998,-99.149481
+Metro,Cuauhtémoc,01,Intermedia,19.425661,-99.154598
+Metro,Insurgentes,01,Intermedia,19.423652,-99.163289
+Metro,Sevilla,01,Intermedia,19.42185,-99.171119
+Metro,Chapultepec,01,Intermedia,19.420746,-99.176417
+Metro,Juanacatlán,01,Intermedia,19.412952,-99.181984
+Metro,Tacubaya,01,Transbordo,19.402514,-99.187637
+Metro,Observatorio,01,Terminal,19.398282,-99.200405
+Metro,Cuatro Caminos,02,Terminal,19.459593,-99.215842
+Metro,Panteones,02,Intermedia,19.458639,-99.202949
+Metro,Tacuba,02,Transbordo,19.459376,-99.188231
+Metro,Cuitláhuac,02,Intermedia,19.457254,-99.181496
+Metro,Popotla,02,Intermedia,19.452909,-99.175494
+Metro,Colegio Militar,02,Intermedia,19.449274,-99.171779
+Metro,Normal,02,Intermedia,19.444558,-99.167274
+Metro,San Cosme,02,Intermedia,19.441904,-99.160662
+Metro,Revolución,02,Intermedia,19.439227,-99.154228
+Metro,Hidalgo,02,Transbordo,19.437547,-99.147223
+Metro,Bellas Artes,02,Transbordo,19.436378,-99.141614
+Metro,Allende,02,Intermedia,19.435558,-99.136868
+Metro,Zócalo/Tenochtitlan,02,Intermedia,19.432502,-99.132251
+Metro,Pino Suárez,02,Transbordo,19.424385,-99.132942
+Metro,San Antonio Abad,02,Intermedia,19.416022,-99.13454
+Metro,Chabacano,02,Transbordo,19.40918,-99.135618
+Metro,Viaducto,02,Intermedia,19.400869,-99.1369
+Metro,Xola,02,Intermedia,19.395211,-99.137808
+Metro,Villa de Cortés,02,Intermedia,19.387582,-99.138959
+Metro,Nativitas,02,Intermedia,19.379533,-99.140188
+Metro,Portales,02,Intermedia,19.369925,-99.141574
+Metro,Ermita,02,Transbordo,19.361979,-99.142904
+Metro,General Anaya,02,Intermedia,19.353236,-99.145006
+Metro,Tasqueña,02,Terminal,19.343757,-99.139533
+Metro,Indios Verdes,03,Terminal,19.495338,-99.11951
+Metro,Deportivo 18 de Marzo,03,Transbordo,19.485114,-99.125498
+Metro,Potrero,03,Intermedia,19.477192,-99.132014
+Metro,La Raza,03,Transbordo,19.46888,-99.139506
+Metro,Tlatelolco,03,Intermedia,19.455058,-99.143133
+Metro,Guerrero,03,Transbordo,19.444726,-99.145193
+Metro,Hidalgo,03,Transbordo,19.437382,-99.146783
+Metro,Juárez,03,Intermedia,19.43325,-99.147683
+Metro,Balderas,03,Transbordo,19.42648,-99.14906
+Metro,Niños Héroes/Poder Judicial CDMX,03,Intermedia,19.419484,-99.150364
+Metro,Hospital General,03,Intermedia,19.413759,-99.153245
+Metro,Centro Médico,03,Transbordo,19.407453,-99.155135
+Metro,Etiopía/Plaza de la Transparencia,03,Intermedia,19.395921,-99.156031
+Metro,Eugenia,03,Intermedia,19.386169,-99.157205
+Metro,División del Norte,03,Intermedia,19.379184,-99.159479
+Metro,Zapata,03,Transbordo,19.371192,-99.16451
+Metro,Coyoacán,03,Intermedia,19.361359,-99.170862
+Metro,Viveros/Derechos Humanos,03,Intermedia,19.353459,-99.176001
+Metro,Miguel Ángel de Quevedo,03,Intermedia,19.346252,-99.180757
+Metro,Copilco,03,Intermedia,19.336099,-99.176974
+Metro,Universidad,03,Terminal,19.324353,-99.173938
+Metro,Santa Anita,04,Terminal / Transbordo,19.402892,-99.121696
+Metro,Jamaica,04,Transbordo,19.410915,-99.121744
+Metro,Fray Servando,04,Intermedia,19.42159,-99.120533
+Metro,Candelaria,04,Transbordo,19.428764,-99.119426
+Metro,Morelos,04,Transbordo,19.439664,-99.118152
+Metro,Canal del Norte,04,Intermedia,19.448945,-99.116133
+Metro,Consulado,04,Transbordo,19.458018,-99.113904
+Metro,Bondojito,04,Intermedia,19.464631,-99.111977
+Metro,Talismán,04,Intermedia,19.474358,-99.108012
+Metro,Martín Carrera,04,Terminal / Transbordo,19.485044,-99.104369
+Metro,Politécnico,05,Terminal,19.500679,-99.149206
+Metro,Instituto del Petróleo,05,Transbordo,19.489339,-99.14471
+Metro,Autobuses del Norte,05,Intermedia,19.479071,-99.140651
+Metro,La Raza,05,Transbordo,19.469666,-99.136516
+Metro,Misterios,05,Intermedia,19.463112,-99.13024
+Metro,Valle Gómez,05,Intermedia,19.458872,-99.119491
+Metro,Consulado,05,Transbordo,19.455136,-99.113536
+Metro,Eduardo Molina,05,Intermedia,19.451398,-99.1053
+Metro,Aragón,05,Intermedia,19.451258,-99.096205
+Metro,Oceanía,05,Transbordo,19.44502,-99.086873
+Metro,Terminal Aérea,05,Intermedia,19.434265,-99.088076
+Metro,Hangares,05,Intermedia,19.42435,-99.088134
+Metro,Pantitlán,05,Terminal / Transbordo,19.415105,-99.074329
+Metro,El Rosario,06,Terminal / Transbordo,19.50463,-99.19977
+Metro,Tezozómoc,06,Intermedia,19.494895,-99.196023
+Metro,UAM Azcapotzalco,06,Intermedia,19.490908,-99.186267
+Metro,Ferrería/Arena Ciudad de México,06,Intermedia,19.490673,-99.174152
+Metro,Norte 45,06,Intermedia,19.488671,-99.16299
+Metro,Vallejo,06,Intermedia,19.489848,-99.156004
+Metro,Instituto del Petróleo,06,Transbordo,19.491044,-99.148126
+Metro,Lindavista,06,Intermedia,19.488113,-99.135071
+Metro,Deportivo 18 de Marzo,06,Transbordo,19.483482,-99.125304
+Metro,La Villa/Basílica,06,Intermedia,19.481736,-99.118369
+Metro,Martín Carrera,06,Terminal / Transbordo,19.482939,-99.107475
+Metro,El Rosario,07,Terminal / Transbordo,19.504738,-99.200116
+Metro,Aquiles Serdán,07,Intermedia,19.49064,-99.195352
+Metro,Camarones,07,Intermedia,19.479112,-99.190038
+Metro,Refinería,07,Intermedia,19.469473,-99.190506
+Metro,Tacuba,07,Transbordo,19.458235,-99.187169
+Metro,San Joaquín,07,Intermedia,19.445008,-99.191767
+Metro,Polanco,07,Intermedia,19.433553,-99.190925
+Metro,Auditorio,07,Intermedia,19.425764,-99.192029
+Metro,Constituyentes,07,Intermedia,19.411771,-99.191352
+Metro,Tacubaya,07,Transbordo,19.40219,-99.186754
+Metro,San Pedro de Los Pinos,07,Intermedia,19.391492,-99.185806
+Metro,San Antonio,07,Intermedia,19.384338,-99.186614
+Metro,Mixcoac,07,Transbordo,19.376257,-99.187582
+Metro,Barranca del Muerto,07,Terminal,19.361502,-99.189264
+Metro,Garibaldi/Lagunilla,08,Terminal / Transbordo,19.444001,-99.139004
+Metro,Bellas Artes,08,Transbordo,19.437013,-99.140421
+Metro,San Juan de Letrán,08,Intermedia,19.43158,-99.141251
+Metro,Salto del Agua,08,Transbordo,19.427718,-99.141852
+Metro,Doctores,08,Intermedia,19.421546,-99.143189
+Metro,Obrera,08,Intermedia,19.41324,-99.144038
+Metro,Chabacano,08,Transbordo,19.410207,-99.133751
+Metro,La Viga,08,Intermedia,19.406709,-99.126269
+Metro,Santa Anita,08,Transbordo,19.404123,-99.120657
+Metro,Coyuya,08,Intermedia,19.398303,-99.11348
+Metro,Iztacalco,08,Intermedia,19.388289,-99.112112
+Metro,Apatlaco,08,Intermedia,19.3791,-99.10949
+Metro,Aculco,08,Intermedia,19.373211,-99.107704
+Metro,Escuadrón 201,08,Intermedia,19.364836,-99.109485
+Metro,Atlalilco,08,Transbordo,19.356084,-99.101309
+Metro,Iztapalapa,08,Intermedia,19.357825,-99.093449
+Metro,Cerro de la Estrella,08,Intermedia,19.356048,-99.085616
+Metro,UAM-I,08,Intermedia,19.351056,-99.074817
+Metro,Constitución de 1917,08,Terminal,19.345968,-99.063799
+Metro,Pantitlán,09,Terminal / Transbordo,19.415351,-99.072205
+Metro,Puebla,09,Intermedia,19.407192,-99.082386
+Metro,Ciudad Deportiva,09,Intermedia,19.408434,-99.091252
+Metro,Velódromo,09,Intermedia,19.408539,-99.103158
+Metro,Mixhiuca,09,Intermedia,19.408371,-99.112968
+Metro,Jamaica,09,Transbordo,19.409103,-99.12235
+Metro,Chabacano,09,Transbordo,19.408515,-99.133973
+Metro,Lázaro Cárdenas,09,Intermedia,19.407218,-99.144628
+Metro,Centro Médico,09,Transbordo,19.406561,-99.156028
+Metro,Chilpancingo,09,Intermedia,19.40593,-99.168519
+Metro,Patriotismo,09,Intermedia,19.406109,-99.178923
+Metro,Tacubaya,09,Terminal / Transbordo,19.401461,-99.187761
+Metro,Tláhuac,12,Terminal,19.286022,-99.014198
+Metro,Tlaltenco,12,Intermedia,19.294353,-99.024031
+Metro,Zapotitlán,12,Intermedia,19.296656,-99.034307
+Metro,Nopalera,12,Intermedia,19.299957,-99.045993
+Metro,Olivos,12,Intermedia,19.304322,-99.059511
+Metro,Tezonco,12,Intermedia,19.306309,-99.06527
+Metro,Periferico Oriente,12,Intermedia,19.317612,-99.074506
+Metro,Calle 11,12,Intermedia,19.320471,-99.085873
+Metro,Lomas Estrella,12,Intermedia,19.322149,-99.09575
+Metro,San Andres Tomatlán,12,Intermedia,19.328145,-99.104516
+Metro,Culhuacán,12,Intermedia,19.336846,-99.108959
+Metro,Atlalilco,12,Transbordo,19.352754,-99.106243
+Metro,Mexicaltzingo,12,Intermedia,19.357763,-99.123143
+Metro,Ermita,12,Transbordo,19.359824,-99.141631
+Metro,Eje Central,12,Intermedia,19.361341,-99.151423
+Metro,Parque de los Venados,12,Intermedia,19.370659,-99.158718
+Metro,Zapata,12,Transbordo,19.370845,-99.165599
+Metro,Hospital 20 de Noviembre,12,Intermedia,19.372013,-99.170884
+Metro,Insurgentes Sur,12,Intermedia,19.373553,-99.17825
+Metro,Mixcoac,12,Terminal / Transbordo,19.375699,-99.186731
+Metro,Pantitlán,A,Terminal / Transbordo,19.415298,-99.071923
+Metro,Agrícola Oriental,A,Intermedia,19.404619,-99.069566
+Metro,Canal de San Juan,A,Intermedia,19.398763,-99.059423
+Metro,Tepalcates,A,Intermedia,19.391276,-99.046329
+Metro,Guelatao,A,Intermedia,19.385154,-99.03566
+Metro,Peñón Viejo,A,Intermedia,19.373305,-99.017055
+Metro,Acatitla,A,Intermedia,19.364717,-99.005673
+Metro,Santa Marta,A,Intermedia,19.360305,-98.995178
+Metro,Los Reyes,A,Intermedia,19.359037,-98.976867
+Metro,La Paz,A,Terminal,19.350562,-98.960937
+Metro,Buenavista,B,Terminal,19.446186,-99.152351
+Metro,Guerrero,B,Transbordo,19.445145,-99.146139
+Metro,Garibaldi/Lagunilla,B,Transbordo,19.44389,-99.137866
+Metro,Lagunilla,B,Intermedia,19.44322,-99.13023
+Metro,Tepito,B,Intermedia,19.442789,-99.124067
+Metro,Morelos,B,Transbordo,19.439167,-99.119569
+Metro,San Lázaro,B,Transbordo,19.432371,-99.112961
+Metro,Ricardo Flores Magón,B,Intermedia,19.436565,-99.103709
+Metro,Romero Rubio,B,Intermedia,19.440835,-99.094202
+Metro,Oceanía,B,Transbordo,19.445695,-99.087217
+Metro,Deportivo Oceanía,B,Intermedia,19.451011,-99.079334
+Metro,Bosque de Aragón,B,Intermedia,19.458095,-99.069289
+Metro,Villa de Aragón,B,Intermedia,19.461671,-99.061382
+Metro,Nezahualcóyotl,B,Intermedia,19.472886,-99.054613
+Metro,Impulsora,B,Intermedia,19.485753,-99.048957
+Metro,Río de los Remedios,B,Intermedia,19.490689,-99.046787
+Metro,Múzquiz,B,Intermedia,19.50149,-99.042067
+Metro,Ecatepec,B,Intermedia,19.515125,-99.036069
+Metro,Olímpica,B,Intermedia,19.521345,-99.033342
+Metro,Plaza Aragón,B,Intermedia,19.528476,-99.030185
+Metro,Ciudad Azteca,B,Terminal,19.534513,-99.02751
